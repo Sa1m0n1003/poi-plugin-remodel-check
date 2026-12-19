@@ -1,0 +1,14 @@
+{
+  "byTarget": {
+    "1040": 5,
+    "1071": 5,
+    "743": 3,
+    "748": 3,
+    "749": 3,
+    "744": 2,
+    "745": 2,
+    "1036": 2,
+    "1061": 1
+  },
+  "note": "改造目标形态 id -> 工厂资源数量；来自 poi-plugin-rika-misc-utils data/client-costs.json（游戏客户端 6.3.5.0）的 arsenalMaterialByTarget"
+}

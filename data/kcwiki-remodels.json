@@ -1,0 +1,11644 @@
+{
+ "source": "舰娘百科（zh.kcwiki.cn）模块:舰娘数据 / 模块:舰娘装备数据改",
+ "fetchedAt": "2026-12-19",
+ "forms": {
+  "1": {
+   "code": "031",
+   "name": "睦月",
+   "stype": 2,
+   "next": {
+    "id": 254,
+    "name": "睦月改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "2": {
+   "code": "032",
+   "name": "如月",
+   "stype": 2,
+   "next": {
+    "id": 255,
+    "name": "如月改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "6": {
+   "code": "035",
+   "name": "长月",
+   "stype": 2,
+   "next": {
+    "id": 258,
+    "name": "长月改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "7": {
+   "code": "037",
+   "name": "三日月",
+   "stype": 2,
+   "next": {
+    "id": 260,
+    "name": "三日月改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "9": {
+   "code": "011",
+   "name": "吹雪",
+   "stype": 2,
+   "next": {
+    "id": 201,
+    "name": "吹雪改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "10": {
+   "code": "012",
+   "name": "白雪",
+   "stype": 2,
+   "next": {
+    "id": 202,
+    "name": "白雪改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "11": {
+   "code": "014",
+   "name": "深雪",
+   "stype": 2,
+   "next": {
+    "id": 204,
+    "name": "深雪改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "12": {
+   "code": "016",
+   "name": "矶波",
+   "stype": 2,
+   "next": {
+    "id": 206,
+    "name": "矶波改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "13": {
+   "code": "017",
+   "name": "绫波",
+   "stype": 2,
+   "next": {
+    "id": 207,
+    "name": "绫波改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "14": {
+   "code": "018",
+   "name": "敷波",
+   "stype": 2,
+   "next": {
+    "id": 208,
+    "name": "敷波改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "15": {
+   "code": "068",
+   "name": "曙",
+   "stype": 2,
+   "next": {
+    "id": 231,
+    "name": "曙改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "16": {
+   "code": "070",
+   "name": "潮",
+   "stype": 2,
+   "next": {
+    "id": 233,
+    "name": "潮改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "17": {
+   "code": "091",
+   "name": "阳炎",
+   "stype": 2,
+   "next": {
+    "id": 225,
+    "name": "阳炎改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "18": {
+   "code": "092",
+   "name": "不知火",
+   "stype": 2,
+   "next": {
+    "id": 226,
+    "name": "不知火改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "19": {
+   "code": "093",
+   "name": "黑潮",
+   "stype": 2,
+   "next": {
+    "id": 227,
+    "name": "黑潮改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "20": {
+   "code": "005",
+   "name": "雪风",
+   "stype": 2,
+   "next": {
+    "id": 228,
+    "name": "雪风改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "21": {
+   "code": "042",
+   "name": "长良",
+   "stype": 3,
+   "next": {
+    "id": 218,
+    "name": "长良改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "22": {
+   "code": "043",
+   "name": "五十铃",
+   "stype": 3,
+   "next": {
+    "id": 219,
+    "name": "五十铃改",
+    "stype": 3,
+    "level": 12,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "23": {
+   "code": "045",
+   "name": "由良",
+   "stype": 3,
+   "next": {
+    "id": 220,
+    "name": "由良改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "24": {
+   "code": "019",
+   "name": "大井",
+   "stype": 3,
+   "next": {
+    "id": 57,
+    "name": "大井改",
+    "stype": 4,
+    "level": 10,
+    "ammo": 400,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "25": {
+   "code": "020",
+   "name": "北上",
+   "stype": 3,
+   "next": {
+    "id": 58,
+    "name": "北上改",
+    "stype": 4,
+    "level": 10,
+    "ammo": 400,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "26": {
+   "code": "026",
+   "name": "扶桑",
+   "stype": 9,
+   "next": {
+    "id": 286,
+    "name": "扶桑改",
+    "stype": 10,
+    "level": 20,
+    "ammo": 150,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "27": {
+   "code": "027",
+   "name": "山城",
+   "stype": 9,
+   "next": {
+    "id": 287,
+    "name": "山城改",
+    "stype": 10,
+    "level": 20,
+    "ammo": 150,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "28": {
+   "code": "033",
+   "name": "皋月",
+   "stype": 2,
+   "next": {
+    "id": 256,
+    "name": "皋月改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "29": {
+   "code": "034",
+   "name": "文月",
+   "stype": 2,
+   "next": {
+    "id": 257,
+    "name": "文月改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "30": {
+   "code": "036",
+   "name": "菊月",
+   "stype": 2,
+   "next": {
+    "id": 259,
+    "name": "菊月改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "31": {
+   "code": "038",
+   "name": "望月",
+   "stype": 2,
+   "next": {
+    "id": 261,
+    "name": "望月改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "32": {
+   "code": "013",
+   "name": "初雪",
+   "stype": 2,
+   "next": {
+    "id": 203,
+    "name": "初雪改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "33": {
+   "code": "015",
+   "name": "丛云",
+   "stype": 2,
+   "next": {
+    "id": 205,
+    "name": "丛云改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "34": {
+   "code": "071",
+   "name": "晓",
+   "stype": 2,
+   "next": {
+    "id": 234,
+    "name": "晓改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "35": {
+   "code": "072",
+   "name": "响",
+   "stype": 2,
+   "next": {
+    "id": 235,
+    "name": "响改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "36": {
+   "code": "073",
+   "name": "雷",
+   "stype": 2,
+   "next": {
+    "id": 236,
+    "name": "雷改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "37": {
+   "code": "074",
+   "name": "电",
+   "stype": 2,
+   "next": {
+    "id": 237,
+    "name": "电改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "38": {
+   "code": "075",
+   "name": "初春",
+   "stype": 2,
+   "next": {
+    "id": 238,
+    "name": "初春改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "39": {
+   "code": "076",
+   "name": "子日",
+   "stype": 2,
+   "next": {
+    "id": 239,
+    "name": "子日改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "40": {
+   "code": "077",
+   "name": "若叶",
+   "stype": 2,
+   "next": {
+    "id": 240,
+    "name": "若叶改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "41": {
+   "code": "078",
+   "name": "初霜",
+   "stype": 2,
+   "next": {
+    "id": 241,
+    "name": "初霜改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "42": {
+   "code": "079",
+   "name": "白露",
+   "stype": 2,
+   "next": {
+    "id": 242,
+    "name": "白露改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "43": {
+   "code": "080",
+   "name": "时雨",
+   "stype": 2,
+   "next": {
+    "id": 243,
+    "name": "时雨改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "44": {
+   "code": "081",
+   "name": "村雨",
+   "stype": 2,
+   "next": {
+    "id": 244,
+    "name": "村雨改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "45": {
+   "code": "082",
+   "name": "夕立",
+   "stype": 2,
+   "next": {
+    "id": 245,
+    "name": "夕立改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "46": {
+   "code": "083",
+   "name": "五月雨",
+   "stype": 2,
+   "next": {
+    "id": 246,
+    "name": "五月雨改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "47": {
+   "code": "084",
+   "name": "凉风",
+   "stype": 2,
+   "next": {
+    "id": 247,
+    "name": "凉风改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "48": {
+   "code": "089",
+   "name": "霰",
+   "stype": 2,
+   "next": {
+    "id": 252,
+    "name": "霰改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "49": {
+   "code": "090",
+   "name": "霞",
+   "stype": 2,
+   "next": {
+    "id": 253,
+    "name": "霞改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "50": {
+   "code": "010",
+   "name": "岛风",
+   "stype": 2,
+   "next": {
+    "id": 229,
+    "name": "岛风改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 120,
+    "forward": true,
+    "items": []
+   }
+  },
+  "51": {
+   "code": "028",
+   "name": "天龙",
+   "stype": 3,
+   "next": {
+    "id": 213,
+    "name": "天龙改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 150,
+    "forward": true,
+    "items": []
+   }
+  },
+  "52": {
+   "code": "029",
+   "name": "龙田",
+   "stype": 3,
+   "next": {
+    "id": 214,
+    "name": "龙田改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 150,
+    "forward": true,
+    "items": []
+   }
+  },
+  "53": {
+   "code": "044",
+   "name": "名取",
+   "stype": 3,
+   "next": {
+    "id": 221,
+    "name": "名取改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "54": {
+   "code": "046",
+   "name": "川内",
+   "stype": 3,
+   "next": {
+    "id": 222,
+    "name": "川内改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "55": {
+   "code": "047",
+   "name": "神通",
+   "stype": 3,
+   "next": {
+    "id": 223,
+    "name": "神通改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "56": {
+   "code": "048",
+   "name": "那珂",
+   "stype": 3,
+   "next": {
+    "id": 224,
+    "name": "那珂改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "57": {
+   "code": "097",
+   "name": "大井改",
+   "stype": 4,
+   "next": {
+    "id": 118,
+    "name": "大井改二",
+    "stype": 4,
+    "level": 50,
+    "ammo": 770,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "58": {
+   "code": "098",
+   "name": "北上改",
+   "stype": 4,
+   "next": {
+    "id": 119,
+    "name": "北上改二",
+    "stype": 4,
+    "level": 50,
+    "ammo": 770,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "59": {
+   "code": "052",
+   "name": "古鹰",
+   "stype": 5,
+   "next": {
+    "id": 262,
+    "name": "古鹰改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 300,
+    "steel": 250,
+    "forward": true,
+    "items": []
+   }
+  },
+  "60": {
+   "code": "053",
+   "name": "加古",
+   "stype": 5,
+   "next": {
+    "id": 263,
+    "name": "加古改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 300,
+    "steel": 250,
+    "forward": true,
+    "items": []
+   }
+  },
+  "61": {
+   "code": "054",
+   "name": "青叶",
+   "stype": 5,
+   "next": {
+    "id": 264,
+    "name": "青叶改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 300,
+    "steel": 250,
+    "forward": true,
+    "items": []
+   }
+  },
+  "62": {
+   "code": "055",
+   "name": "妙高",
+   "stype": 5,
+   "next": {
+    "id": 265,
+    "name": "妙高改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 450,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "63": {
+   "code": "056",
+   "name": "那智",
+   "stype": 5,
+   "next": {
+    "id": 266,
+    "name": "那智改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 450,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "64": {
+   "code": "057",
+   "name": "足柄",
+   "stype": 5,
+   "next": {
+    "id": 267,
+    "name": "足柄改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 450,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "65": {
+   "code": "058",
+   "name": "羽黑",
+   "stype": 5,
+   "next": {
+    "id": 268,
+    "name": "羽黑改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 450,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "66": {
+   "code": "059",
+   "name": "高雄",
+   "stype": 5,
+   "next": {
+    "id": 269,
+    "name": "高雄改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 450,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "67": {
+   "code": "060",
+   "name": "爱宕",
+   "stype": 5,
+   "next": {
+    "id": 270,
+    "name": "爱宕改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 450,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "68": {
+   "code": "061",
+   "name": "摩耶",
+   "stype": 5,
+   "next": {
+    "id": 271,
+    "name": "摩耶改",
+    "stype": 5,
+    "level": 18,
+    "ammo": 300,
+    "steel": 250,
+    "forward": true,
+    "items": []
+   }
+  },
+  "69": {
+   "code": "062",
+   "name": "鸟海",
+   "stype": 5,
+   "next": {
+    "id": 272,
+    "name": "鸟海改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 450,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "70": {
+   "code": "051",
+   "name": "最上",
+   "stype": 5,
+   "next": {
+    "id": 73,
+    "name": "最上改",
+    "stype": 6,
+    "level": 10,
+    "ammo": 70,
+    "steel": 210,
+    "forward": true,
+    "items": []
+   }
+  },
+  "71": {
+   "code": "063",
+   "name": "利根",
+   "stype": 5,
+   "next": {
+    "id": 273,
+    "name": "利根改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 450,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "72": {
+   "code": "064",
+   "name": "筑摩",
+   "stype": 5,
+   "next": {
+    "id": 274,
+    "name": "筑摩改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 450,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "73": {
+   "code": "101",
+   "name": "最上改",
+   "stype": 6,
+   "next": {
+    "id": 501,
+    "name": "最上改二",
+    "stype": 6,
+    "level": 80,
+    "ammo": 2200,
+    "steel": 1800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 60
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "aviationMat",
+      "name": "新型航空兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "74": {
+   "code": "094",
+   "name": "祥凤",
+   "stype": 7,
+   "next": {
+    "id": 282,
+    "name": "祥凤改",
+    "stype": 7,
+    "level": 25,
+    "ammo": 210,
+    "steel": 380,
+    "forward": true,
+    "items": []
+   }
+  },
+  "75": {
+   "code": "065",
+   "name": "飞鹰",
+   "stype": 7,
+   "next": {
+    "id": 283,
+    "name": "飞鹰改",
+    "stype": 7,
+    "level": 25,
+    "ammo": 250,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "76": {
+   "code": "030",
+   "name": "龙骧",
+   "stype": 7,
+   "next": {
+    "id": 281,
+    "name": "龙骧改",
+    "stype": 7,
+    "level": 25,
+    "ammo": 220,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "77": {
+   "code": "003",
+   "name": "伊势",
+   "stype": 9,
+   "next": {
+    "id": 82,
+    "name": "伊势改",
+    "stype": 10,
+    "level": 10,
+    "ammo": 150,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "78": {
+   "code": "021",
+   "name": "金刚",
+   "stype": 8,
+   "next": {
+    "id": 209,
+    "name": "金刚改",
+    "stype": 8,
+    "level": 25,
+    "ammo": 600,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "79": {
+   "code": "023",
+   "name": "榛名",
+   "stype": 8,
+   "next": {
+    "id": 211,
+    "name": "榛名改",
+    "stype": 8,
+    "level": 25,
+    "ammo": 600,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "80": {
+   "code": "001",
+   "name": "长门",
+   "stype": 9,
+   "next": {
+    "id": 275,
+    "name": "长门改",
+    "stype": 9,
+    "level": 30,
+    "ammo": 900,
+    "steel": 800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "81": {
+   "code": "002",
+   "name": "陆奥",
+   "stype": 9,
+   "next": {
+    "id": 276,
+    "name": "陆奥改",
+    "stype": 9,
+    "level": 30,
+    "ammo": 900,
+    "steel": 800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "82": {
+   "code": "102",
+   "name": "伊势改",
+   "stype": 10,
+   "next": {
+    "id": 553,
+    "name": "伊势改二",
+    "stype": 10,
+    "level": 88,
+    "ammo": 4800,
+    "steel": 7200,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 80
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "83": {
+   "code": "006",
+   "name": "赤城",
+   "stype": 11,
+   "next": {
+    "id": 277,
+    "name": "赤城改",
+    "stype": 11,
+    "level": 30,
+    "ammo": 300,
+    "steel": 700,
+    "forward": true,
+    "items": []
+   }
+  },
+  "84": {
+   "code": "007",
+   "name": "加贺",
+   "stype": 11,
+   "next": {
+    "id": 278,
+    "name": "加贺改",
+    "stype": 11,
+    "level": 30,
+    "ammo": 300,
+    "steel": 750,
+    "forward": true,
+    "items": []
+   }
+  },
+  "85": {
+   "code": "024",
+   "name": "雾岛",
+   "stype": 8,
+   "next": {
+    "id": 212,
+    "name": "雾岛改",
+    "stype": 8,
+    "level": 25,
+    "ammo": 600,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "86": {
+   "code": "022",
+   "name": "比叡",
+   "stype": 8,
+   "next": {
+    "id": 210,
+    "name": "比叡改",
+    "stype": 8,
+    "level": 25,
+    "ammo": 600,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "87": {
+   "code": "004",
+   "name": "日向",
+   "stype": 9,
+   "next": {
+    "id": 88,
+    "name": "日向改",
+    "stype": 10,
+    "level": 10,
+    "ammo": 150,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "88": {
+   "code": "103",
+   "name": "日向改",
+   "stype": 10,
+   "next": {
+    "id": 554,
+    "name": "日向改二",
+    "stype": 10,
+    "level": 90,
+    "ammo": 4500,
+    "steel": 8800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 181
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "aviationMat",
+      "name": "新型航空兵装资材",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "89": {
+   "code": "025",
+   "name": "凤翔",
+   "stype": 7,
+   "next": {
+    "id": 285,
+    "name": "凤翔改",
+    "stype": 7,
+    "level": 25,
+    "ammo": 150,
+    "steel": 350,
+    "forward": true,
+    "items": []
+   }
+  },
+  "90": {
+   "code": "008",
+   "name": "苍龙",
+   "stype": 11,
+   "next": {
+    "id": 279,
+    "name": "苍龙改",
+    "stype": 11,
+    "level": 30,
+    "ammo": 300,
+    "steel": 650,
+    "forward": true,
+    "items": []
+   }
+  },
+  "91": {
+   "code": "009",
+   "name": "飞龙",
+   "stype": 11,
+   "next": {
+    "id": 280,
+    "name": "飞龙改",
+    "stype": 11,
+    "level": 30,
+    "ammo": 300,
+    "steel": 650,
+    "forward": true,
+    "items": []
+   }
+  },
+  "92": {
+   "code": "066",
+   "name": "隼鹰",
+   "stype": 7,
+   "next": {
+    "id": 284,
+    "name": "隼鹰改",
+    "stype": 7,
+    "level": 25,
+    "ammo": 250,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "93": {
+   "code": "067",
+   "name": "胧",
+   "stype": 2,
+   "next": {
+    "id": 230,
+    "name": "胧改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "94": {
+   "code": "069",
+   "name": "涟",
+   "stype": 2,
+   "next": {
+    "id": 232,
+    "name": "涟改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "95": {
+   "code": "085",
+   "name": "朝潮",
+   "stype": 2,
+   "next": {
+    "id": 248,
+    "name": "朝潮改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "96": {
+   "code": "086",
+   "name": "大潮",
+   "stype": 2,
+   "next": {
+    "id": 249,
+    "name": "大潮改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "97": {
+   "code": "087",
+   "name": "满潮",
+   "stype": 2,
+   "next": {
+    "id": 250,
+    "name": "满潮改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "98": {
+   "code": "088",
+   "name": "荒潮",
+   "stype": 2,
+   "next": {
+    "id": 251,
+    "name": "荒潮改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "99": {
+   "code": "039",
+   "name": "球磨",
+   "stype": 3,
+   "next": {
+    "id": 215,
+    "name": "球磨改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "100": {
+   "code": "040",
+   "name": "多摩",
+   "stype": 3,
+   "next": {
+    "id": 216,
+    "name": "多摩改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "101": {
+   "code": "041",
+   "name": "木曾",
+   "stype": 3,
+   "next": {
+    "id": 217,
+    "name": "木曾改",
+    "stype": 3,
+    "level": 20,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "102": {
+   "code": "049",
+   "name": "千岁",
+   "stype": 16,
+   "next": {
+    "id": 104,
+    "name": "千岁改",
+    "stype": 16,
+    "level": 10,
+    "ammo": 40,
+    "steel": 70,
+    "forward": true,
+    "items": []
+   }
+  },
+  "103": {
+   "code": "050",
+   "name": "千代田",
+   "stype": 16,
+   "next": {
+    "id": 105,
+    "name": "千代田改",
+    "stype": 16,
+    "level": 10,
+    "ammo": 40,
+    "steel": 70,
+    "forward": true,
+    "items": []
+   }
+  },
+  "104": {
+   "code": "095",
+   "name": "千岁改",
+   "stype": 16,
+   "next": {
+    "id": 106,
+    "name": "千岁甲",
+    "stype": 16,
+    "level": 12,
+    "ammo": 80,
+    "steel": 70,
+    "forward": true,
+    "items": []
+   }
+  },
+  "105": {
+   "code": "096",
+   "name": "千代田改",
+   "stype": 16,
+   "next": {
+    "id": 107,
+    "name": "千代田甲",
+    "stype": 16,
+    "level": 12,
+    "ammo": 80,
+    "steel": 70,
+    "forward": true,
+    "items": []
+   }
+  },
+  "106": {
+   "code": "099",
+   "name": "千岁甲",
+   "stype": 16,
+   "next": {
+    "id": 108,
+    "name": "千岁航",
+    "stype": 7,
+    "level": 15,
+    "ammo": 60,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "107": {
+   "code": "100",
+   "name": "千代田甲",
+   "stype": 16,
+   "next": {
+    "id": 109,
+    "name": "千代田航",
+    "stype": 7,
+    "level": 15,
+    "ammo": 60,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "108": {
+   "code": "104",
+   "name": "千岁航",
+   "stype": 7,
+   "next": {
+    "id": 291,
+    "name": "千岁航改",
+    "stype": 7,
+    "level": 35,
+    "ammo": 250,
+    "steel": 550,
+    "forward": true,
+    "items": []
+   }
+  },
+  "109": {
+   "code": "105",
+   "name": "千代田航",
+   "stype": 7,
+   "next": {
+    "id": 292,
+    "name": "千代田航改",
+    "stype": 7,
+    "level": 35,
+    "ammo": 250,
+    "steel": 550,
+    "forward": true,
+    "items": []
+   }
+  },
+  "110": {
+   "code": "106",
+   "name": "翔鹤",
+   "stype": 11,
+   "next": {
+    "id": 288,
+    "name": "翔鹤改",
+    "stype": 11,
+    "level": 30,
+    "ammo": 350,
+    "steel": 750,
+    "forward": true,
+    "items": []
+   }
+  },
+  "111": {
+   "code": "107",
+   "name": "瑞鹤",
+   "stype": 11,
+   "next": {
+    "id": 112,
+    "name": "瑞鹤改",
+    "stype": 11,
+    "level": 25,
+    "ammo": 350,
+    "steel": 750,
+    "forward": true,
+    "items": []
+   }
+  },
+  "112": {
+   "code": "108",
+   "name": "瑞鹤改",
+   "stype": 11,
+   "next": {
+    "id": 462,
+    "name": "瑞鹤改二",
+    "stype": 11,
+    "level": 77,
+    "ammo": 1200,
+    "steel": 3700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "113": {
+   "code": "109",
+   "name": "鬼怒",
+   "stype": 3,
+   "next": {
+    "id": 289,
+    "name": "鬼怒改",
+    "stype": 3,
+    "level": 17,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "114": {
+   "code": "110",
+   "name": "阿武隈",
+   "stype": 3,
+   "next": {
+    "id": 290,
+    "name": "阿武隈改",
+    "stype": 3,
+    "level": 17,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "115": {
+   "code": "111",
+   "name": "夕张",
+   "stype": 3,
+   "next": {
+    "id": 293,
+    "name": "夕张改",
+    "stype": 3,
+    "level": 25,
+    "ammo": 240,
+    "steel": 280,
+    "forward": true,
+    "items": []
+   }
+  },
+  "116": {
+   "code": "112",
+   "name": "瑞凤",
+   "stype": 7,
+   "next": {
+    "id": 117,
+    "name": "瑞凤改",
+    "stype": 7,
+    "level": 25,
+    "ammo": 210,
+    "steel": 380,
+    "forward": true,
+    "items": []
+   }
+  },
+  "117": {
+   "code": "113",
+   "name": "瑞凤改",
+   "stype": 7,
+   "next": {
+    "id": 555,
+    "name": "瑞凤改二",
+    "stype": 7,
+    "level": 80,
+    "ammo": 700,
+    "steel": 1700,
+    "forward": true,
+    "items": []
+   }
+  },
+  "119": {
+   "code": "115",
+   "name": "北上改二",
+   "stype": 4,
+   "next": {
+    "id": 1071,
+    "name": "北上改三",
+    "stype": 4,
+    "level": 88,
+    "ammo": 1500,
+    "steel": 2500,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 3
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 5
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 550
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 55
+     }
+    ]
+   }
+  },
+  "120": {
+   "code": "116",
+   "name": "三隈",
+   "stype": 5,
+   "next": {
+    "id": 121,
+    "name": "三隈改",
+    "stype": 6,
+    "level": 30,
+    "ammo": 110,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "121": {
+   "code": "117",
+   "name": "三隈改",
+   "stype": 6,
+   "next": {
+    "id": 502,
+    "name": "三隈改二",
+    "stype": 6,
+    "level": 82,
+    "ammo": 2200,
+    "steel": 1800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 60
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "aviationMat",
+      "name": "新型航空兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "122": {
+   "code": "119",
+   "name": "舞风",
+   "stype": 2,
+   "next": {
+    "id": 294,
+    "name": "舞风改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "123": {
+   "code": "120",
+   "name": "衣笠",
+   "stype": 5,
+   "next": {
+    "id": 295,
+    "name": "衣笠改",
+    "stype": 5,
+    "level": 25,
+    "ammo": 300,
+    "steel": 250,
+    "forward": true,
+    "items": []
+   }
+  },
+  "124": {
+   "code": "124",
+   "name": "铃谷",
+   "stype": 5,
+   "next": {
+    "id": 129,
+    "name": "铃谷改",
+    "stype": 6,
+    "level": 35,
+    "ammo": 110,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "125": {
+   "code": "125",
+   "name": "熊野",
+   "stype": 5,
+   "next": {
+    "id": 130,
+    "name": "熊野改",
+    "stype": 6,
+    "level": 35,
+    "ammo": 110,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "126": {
+   "code": "126",
+   "name": "伊168",
+   "stype": 13,
+   "next": {
+    "id": 398,
+    "name": "伊168改",
+    "stype": 13,
+    "level": 50,
+    "ammo": 200,
+    "steel": 130,
+    "forward": true,
+    "items": []
+   }
+  },
+  "127": {
+   "code": "127",
+   "name": "伊58",
+   "stype": 13,
+   "next": {
+    "id": 399,
+    "name": "伊58改",
+    "stype": 14,
+    "level": 50,
+    "ammo": 200,
+    "steel": 140,
+    "forward": true,
+    "items": []
+   }
+  },
+  "128": {
+   "code": "128",
+   "name": "伊8",
+   "stype": 13,
+   "next": {
+    "id": 400,
+    "name": "伊8改",
+    "stype": 14,
+    "level": 50,
+    "ammo": 200,
+    "steel": 150,
+    "forward": true,
+    "items": []
+   }
+  },
+  "129": {
+   "code": "129",
+   "name": "铃谷改",
+   "stype": 6,
+   "next": {
+    "id": 503,
+    "name": "铃谷改二",
+    "stype": 6,
+    "level": 84,
+    "ammo": 1200,
+    "steel": 2000,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "130": {
+   "code": "130",
+   "name": "熊野改",
+   "stype": 6,
+   "next": {
+    "id": 504,
+    "name": "熊野改二",
+    "stype": 6,
+    "level": 84,
+    "ammo": 1200,
+    "steel": 2000,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "131": {
+   "code": "131",
+   "name": "大和",
+   "stype": 9,
+   "next": {
+    "id": 136,
+    "name": "大和改",
+    "stype": 9,
+    "level": 60,
+    "ammo": 2500,
+    "steel": 3000,
+    "forward": true,
+    "items": []
+   }
+  },
+  "132": {
+   "code": "132",
+   "name": "秋云",
+   "stype": 2,
+   "next": {
+    "id": 301,
+    "name": "秋云改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 120,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "133": {
+   "code": "133",
+   "name": "夕云",
+   "stype": 2,
+   "next": {
+    "id": 302,
+    "name": "夕云改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 130,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "134": {
+   "code": "134",
+   "name": "卷云",
+   "stype": 2,
+   "next": {
+    "id": 303,
+    "name": "卷云改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 120,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "135": {
+   "code": "135",
+   "name": "长波",
+   "stype": 2,
+   "next": {
+    "id": 304,
+    "name": "长波改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 130,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "136": {
+   "code": "136",
+   "name": "大和改",
+   "stype": 9,
+   "next": {
+    "id": 911,
+    "name": "大和改二",
+    "stype": 8,
+    "level": 88,
+    "ammo": 9900,
+    "steel": 9800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 3
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "gunMat",
+      "name": "新型火炮兵装资材",
+      "count": 3
+     },
+     {
+      "kind": "material",
+      "key": "boiler",
+      "name": "新型高温高压缶",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "137": {
+   "code": "137",
+   "name": "阿贺野",
+   "stype": 3,
+   "next": {
+    "id": 305,
+    "name": "阿贺野改",
+    "stype": 3,
+    "level": 35,
+    "ammo": 220,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "138": {
+   "code": "138",
+   "name": "能代",
+   "stype": 3,
+   "next": {
+    "id": 306,
+    "name": "能代改",
+    "stype": 3,
+    "level": 35,
+    "ammo": 220,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "139": {
+   "code": "139",
+   "name": "矢矧",
+   "stype": 3,
+   "next": {
+    "id": 307,
+    "name": "矢矧改",
+    "stype": 3,
+    "level": 35,
+    "ammo": 220,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "140": {
+   "code": "140",
+   "name": "酒匂",
+   "stype": 3,
+   "next": {
+    "id": 314,
+    "name": "酒匂改",
+    "stype": 3,
+    "level": 35,
+    "ammo": 220,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "143": {
+   "code": "143",
+   "name": "武藏",
+   "stype": 9,
+   "next": {
+    "id": 148,
+    "name": "武藏改",
+    "stype": 9,
+    "level": 40,
+    "ammo": 2500,
+    "steel": 3000,
+    "forward": true,
+    "items": []
+   }
+  },
+  "145": {
+   "code": "145",
+   "name": "时雨改二",
+   "stype": 2,
+   "next": {
+    "id": 961,
+    "name": "时雨改三",
+    "stype": 2,
+    "level": 97,
+    "ammo": 470,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 77
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 3
+     }
+    ]
+   }
+  },
+  "148": {
+   "code": "148",
+   "name": "武藏改",
+   "stype": 9,
+   "next": {
+    "id": 546,
+    "name": "武藏改二",
+    "stype": 9,
+    "level": 89,
+    "ammo": 9900,
+    "steel": 9600,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 3
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "gunMat",
+      "name": "新型火炮兵装资材",
+      "count": 3
+     }
+    ]
+   }
+  },
+  "149": {
+   "code": "149",
+   "name": "金刚改二",
+   "stype": 8,
+   "next": {
+    "id": 591,
+    "name": "金刚改二丙",
+    "stype": 8,
+    "level": 92,
+    "ammo": 8800,
+    "steel": 7900,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 300
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "gunMat",
+      "name": "新型火炮兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "150": {
+   "code": "150",
+   "name": "比叡改二",
+   "stype": 8,
+   "next": {
+    "id": 592,
+    "name": "比叡改二丙",
+    "stype": 8,
+    "level": 90,
+    "ammo": 8800,
+    "steel": 7800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 330
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "gunMat",
+      "name": "新型火炮兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "151": {
+   "code": "151",
+   "name": "榛名改二",
+   "stype": 8,
+   "next": {
+    "id": 593,
+    "name": "榛名改二乙",
+    "stype": 8,
+    "level": 88,
+    "ammo": 8300,
+    "steel": 7700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 390
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "152": {
+   "code": "152",
+   "name": "雾岛改二",
+   "stype": 8,
+   "next": {
+    "id": 694,
+    "name": "雾岛改二丙",
+    "stype": 8,
+    "level": 89,
+    "ammo": 8900,
+    "steel": 7800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 400
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "gunMat",
+      "name": "新型火炮兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "153": {
+   "code": "153",
+   "name": "大凤",
+   "stype": 18,
+   "next": {
+    "id": 156,
+    "name": "大凤改",
+    "stype": 18,
+    "level": 40,
+    "ammo": 450,
+    "steel": 900,
+    "forward": true,
+    "items": []
+   }
+  },
+  "154": {
+   "code": "154",
+   "name": "香取",
+   "stype": 21,
+   "next": {
+    "id": 343,
+    "name": "香取改",
+    "stype": 21,
+    "level": 35,
+    "ammo": 120,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "155": {
+   "code": "155",
+   "name": "伊401",
+   "stype": 14,
+   "next": {
+    "id": 403,
+    "name": "伊401改",
+    "stype": 14,
+    "level": 35,
+    "ammo": 100,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "158": {
+   "code": "158",
+   "name": "川内改二",
+   "stype": 3,
+   "next": {
+    "id": 751,
+    "name": "川内改二侦",
+    "stype": 3,
+    "level": 92,
+    "ammo": 630,
+    "steel": 550,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 22
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 55
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 3
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:129:10",
+      "name": "熟练见张员(★MAX)",
+      "equipId": 129,
+      "starMin": 10,
+      "count": 1
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:28:4",
+      "name": "22号对水上电探(★+4以上)",
+      "equipId": 28,
+      "starMin": 4,
+      "count": 1
+     }
+    ]
+   }
+  },
+  "161": {
+   "code": "161",
+   "name": "秋津丸",
+   "stype": 17,
+   "next": {
+    "id": 166,
+    "name": "秋津丸改",
+    "stype": 17,
+    "level": 25,
+    "ammo": 80,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "162": {
+   "code": "162",
+   "name": "神威",
+   "stype": 22,
+   "next": {
+    "id": 499,
+    "name": "神威改",
+    "stype": 16,
+    "level": 35,
+    "ammo": 30,
+    "steel": 230,
+    "forward": true,
+    "items": []
+   }
+  },
+  "163": {
+   "code": "163",
+   "name": "丸优",
+   "stype": 13,
+   "next": {
+    "id": 402,
+    "name": "丸优改",
+    "stype": 13,
+    "level": 20,
+    "ammo": 20,
+    "steel": 50,
+    "forward": true,
+    "items": []
+   }
+  },
+  "164": {
+   "code": "164",
+   "name": "弥生",
+   "stype": 2,
+   "next": {
+    "id": 308,
+    "name": "弥生改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "165": {
+   "code": "165",
+   "name": "卯月",
+   "stype": 2,
+   "next": {
+    "id": 309,
+    "name": "卯月改",
+    "stype": 2,
+    "level": 25,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "167": {
+   "code": "167",
+   "name": "矶风",
+   "stype": 2,
+   "next": {
+    "id": 320,
+    "name": "矶风改",
+    "stype": 2,
+    "level": 45,
+    "ammo": 160,
+    "steel": 140,
+    "forward": true,
+    "items": []
+   }
+  },
+  "168": {
+   "code": "168",
+   "name": "浦风",
+   "stype": 2,
+   "next": {
+    "id": 317,
+    "name": "浦风改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "169": {
+   "code": "169",
+   "name": "谷风",
+   "stype": 2,
+   "next": {
+    "id": 313,
+    "name": "谷风改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "170": {
+   "code": "170",
+   "name": "滨风",
+   "stype": 2,
+   "next": {
+    "id": 312,
+    "name": "滨风改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "171": {
+   "code": "171",
+   "name": "俾斯麦",
+   "stype": 8,
+   "next": {
+    "id": 172,
+    "name": "俾斯麦改",
+    "stype": 8,
+    "level": 30,
+    "ammo": 800,
+    "steel": 600,
+    "forward": true,
+    "items": []
+   }
+  },
+  "172": {
+   "code": "172",
+   "name": "俾斯麦改",
+   "stype": 8,
+   "next": {
+    "id": 173,
+    "name": "俾斯麦zwei",
+    "stype": 8,
+    "level": 50,
+    "ammo": 1600,
+    "steel": 1200,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "173": {
+   "code": "173",
+   "name": "俾斯麦zwei",
+   "stype": 8,
+   "next": {
+    "id": 178,
+    "name": "俾斯麦drei",
+    "stype": 8,
+    "level": 75,
+    "ammo": 2400,
+    "steel": 1800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "174": {
+   "code": "174",
+   "name": "Z1",
+   "stype": 2,
+   "next": {
+    "id": 310,
+    "name": "Z1改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 150,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "175": {
+   "code": "175",
+   "name": "Z3",
+   "stype": 2,
+   "next": {
+    "id": 311,
+    "name": "Z3改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 150,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "176": {
+   "code": "176",
+   "name": "欧根亲王",
+   "stype": 5,
+   "next": {
+    "id": 177,
+    "name": "欧根亲王改",
+    "stype": 5,
+    "level": 45,
+    "ammo": 600,
+    "steel": 700,
+    "forward": true,
+    "items": []
+   }
+  },
+  "181": {
+   "code": "181",
+   "name": "天津风",
+   "stype": 2,
+   "next": {
+    "id": 316,
+    "name": "天津风改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 120,
+    "forward": true,
+    "items": []
+   }
+  },
+  "182": {
+   "code": "182",
+   "name": "明石",
+   "stype": 19,
+   "next": {
+    "id": 187,
+    "name": "明石改",
+    "stype": 19,
+    "level": 35,
+    "ammo": 200,
+    "steel": 1500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "183": {
+   "code": "183",
+   "name": "大淀",
+   "stype": 3,
+   "next": {
+    "id": 321,
+    "name": "大淀改",
+    "stype": 3,
+    "level": 35,
+    "ammo": 320,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "184": {
+   "code": "184",
+   "name": "大鲸",
+   "stype": 20,
+   "next": {
+    "id": 185,
+    "name": "龙凤",
+    "stype": 7,
+    "level": 25,
+    "ammo": 450,
+    "steel": 700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "185": {
+   "code": "185",
+   "name": "龙凤",
+   "stype": 7,
+   "next": {
+    "id": 318,
+    "name": "龙凤改",
+    "stype": 7,
+    "level": 50,
+    "ammo": 550,
+    "steel": 450,
+    "forward": true,
+    "items": []
+   }
+  },
+  "186": {
+   "code": "186",
+   "name": "时津风",
+   "stype": 2,
+   "next": {
+    "id": 322,
+    "name": "时津风改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 110,
+    "steel": 120,
+    "forward": true,
+    "items": []
+   }
+  },
+  "190": {
+   "code": "118",
+   "name": "初风",
+   "stype": 2,
+   "next": {
+    "id": 300,
+    "name": "初风改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "191": {
+   "code": "123",
+   "name": "伊19",
+   "stype": 13,
+   "next": {
+    "id": 401,
+    "name": "伊19改",
+    "stype": 14,
+    "level": 50,
+    "ammo": 200,
+    "steel": 140,
+    "forward": true,
+    "items": []
+   }
+  },
+  "196": {
+   "code": "196",
+   "name": "飞龙改二",
+   "stype": 11,
+   "next": {
+    "id": 1031,
+    "name": "飞龙改三",
+    "stype": 11,
+    "level": 98,
+    "ammo": 9300,
+    "steel": 4800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 220
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 6
+     }
+    ]
+   }
+  },
+  "201": {
+   "code": "011a",
+   "name": "吹雪改",
+   "stype": 2,
+   "next": {
+    "id": 426,
+    "name": "吹雪改二",
+    "stype": 2,
+    "level": 70,
+    "ammo": 270,
+    "steel": 230,
+    "forward": true,
+    "items": []
+   }
+  },
+  "202": {
+   "code": "012a",
+   "name": "白雪改",
+   "stype": 2,
+   "next": {
+    "id": 986,
+    "name": "白雪改二",
+    "stype": 2,
+    "level": 77,
+    "ammo": 380,
+    "steel": 270,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 5
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "gunMat",
+      "name": "新型火炮兵装资材",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "203": {
+   "code": "013a",
+   "name": "初雪改",
+   "stype": 2,
+   "next": {
+    "id": 987,
+    "name": "初雪改二",
+    "stype": 2,
+    "level": 78,
+    "ammo": 390,
+    "steel": 330,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "gunMat",
+      "name": "新型火炮兵装资材",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 7
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 28
+     }
+    ]
+   }
+  },
+  "204": {
+   "code": "014a",
+   "name": "深雪改",
+   "stype": 2,
+   "next": {
+    "id": 959,
+    "name": "深雪改二",
+    "stype": 2,
+    "level": 88,
+    "ammo": 390,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "205": {
+   "code": "015a",
+   "name": "丛云改",
+   "stype": 2,
+   "next": {
+    "id": 420,
+    "name": "丛云改二",
+    "stype": 2,
+    "level": 70,
+    "ammo": 250,
+    "steel": 210,
+    "forward": true,
+    "items": []
+   }
+  },
+  "206": {
+   "code": "016a",
+   "name": "矶波改",
+   "stype": 2,
+   "next": {
+    "id": 666,
+    "name": "矶波改二",
+    "stype": 2,
+    "level": 82,
+    "ammo": 340,
+    "steel": 410,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 28
+     },
+     {
+      "kind": "material",
+      "key": "gunMat",
+      "name": "新型火炮兵装资材",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "207": {
+   "code": "017a",
+   "name": "绫波改",
+   "stype": 2,
+   "next": {
+    "id": 195,
+    "name": "绫波改二",
+    "stype": 2,
+    "level": 70,
+    "ammo": 280,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "208": {
+   "code": "018a",
+   "name": "敷波改",
+   "stype": 2,
+   "next": {
+    "id": 627,
+    "name": "敷波改二",
+    "stype": 2,
+    "level": 80,
+    "ammo": 380,
+    "steel": 200,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "209": {
+   "code": "021a",
+   "name": "金刚改",
+   "stype": 8,
+   "next": {
+    "id": 149,
+    "name": "金刚改二",
+    "stype": 8,
+    "level": 75,
+    "ammo": 2400,
+    "steel": 2400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "210": {
+   "code": "022a",
+   "name": "比叡改",
+   "stype": 8,
+   "next": {
+    "id": 150,
+    "name": "比叡改二",
+    "stype": 8,
+    "level": 75,
+    "ammo": 2400,
+    "steel": 2400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "211": {
+   "code": "023a",
+   "name": "榛名改",
+   "stype": 8,
+   "next": {
+    "id": 151,
+    "name": "榛名改二",
+    "stype": 8,
+    "level": 80,
+    "ammo": 2400,
+    "steel": 2400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "212": {
+   "code": "024a",
+   "name": "雾岛改",
+   "stype": 8,
+   "next": {
+    "id": 152,
+    "name": "雾岛改二",
+    "stype": 8,
+    "level": 75,
+    "ammo": 2400,
+    "steel": 2400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "213": {
+   "code": "028a",
+   "name": "天龙改",
+   "stype": 3,
+   "next": {
+    "id": 477,
+    "name": "天龙改二",
+    "stype": 3,
+    "level": 84,
+    "ammo": 480,
+    "steel": 360,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 8
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 24
+     }
+    ]
+   }
+  },
+  "214": {
+   "code": "029a",
+   "name": "龙田改",
+   "stype": 3,
+   "next": {
+    "id": 478,
+    "name": "龙田改二",
+    "stype": 3,
+    "level": 80,
+    "ammo": 420,
+    "steel": 380,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 5
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "215": {
+   "code": "039a",
+   "name": "球磨改",
+   "stype": 3,
+   "next": {
+    "id": 652,
+    "name": "球磨改二",
+    "stype": 3,
+    "level": 88,
+    "ammo": 550,
+    "steel": 880,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 55
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 55
+     }
+    ]
+   }
+  },
+  "216": {
+   "code": "040a",
+   "name": "多摩改",
+   "stype": 3,
+   "next": {
+    "id": 547,
+    "name": "多摩改二",
+    "stype": 3,
+    "level": 70,
+    "ammo": 550,
+    "steel": 700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "217": {
+   "code": "041a",
+   "name": "木曾改",
+   "stype": 3,
+   "next": {
+    "id": 146,
+    "name": "木曾改二",
+    "stype": 4,
+    "level": 65,
+    "ammo": 750,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "219": {
+   "code": "043a",
+   "name": "五十铃改",
+   "stype": 3,
+   "next": {
+    "id": 141,
+    "name": "五十铃改二",
+    "stype": 3,
+    "level": 50,
+    "ammo": 360,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "220": {
+   "code": "045a",
+   "name": "由良改",
+   "stype": 3,
+   "next": {
+    "id": 488,
+    "name": "由良改二",
+    "stype": 3,
+    "level": 77,
+    "ammo": 370,
+    "steel": 770,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "222": {
+   "code": "046a",
+   "name": "川内改",
+   "stype": 3,
+   "next": {
+    "id": 158,
+    "name": "川内改二",
+    "stype": 3,
+    "level": 60,
+    "ammo": 480,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "223": {
+   "code": "047a",
+   "name": "神通改",
+   "stype": 3,
+   "next": {
+    "id": 159,
+    "name": "神通改二",
+    "stype": 3,
+    "level": 60,
+    "ammo": 480,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "224": {
+   "code": "048a",
+   "name": "那珂改",
+   "stype": 3,
+   "next": {
+    "id": 160,
+    "name": "那珂改二",
+    "stype": 3,
+    "level": 48,
+    "ammo": 400,
+    "steel": 480,
+    "forward": true,
+    "items": []
+   }
+  },
+  "225": {
+   "code": "091a",
+   "name": "阳炎改",
+   "stype": 2,
+   "next": {
+    "id": 566,
+    "name": "阳炎改二",
+    "stype": 2,
+    "level": 70,
+    "ammo": 480,
+    "steel": 360,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "226": {
+   "code": "092a",
+   "name": "不知火改",
+   "stype": 2,
+   "next": {
+    "id": 567,
+    "name": "不知火改二",
+    "stype": 2,
+    "level": 72,
+    "ammo": 470,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "227": {
+   "code": "093a",
+   "name": "黑潮改",
+   "stype": 2,
+   "next": {
+    "id": 568,
+    "name": "黑潮改二",
+    "stype": 2,
+    "level": 73,
+    "ammo": 460,
+    "steel": 380,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "228": {
+   "code": "005a",
+   "name": "雪风改",
+   "stype": 2,
+   "next": {
+    "id": 651,
+    "name": "丹阳",
+    "stype": 2,
+    "level": 71,
+    "ammo": 490,
+    "steel": 470,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 50
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "231": {
+   "code": "068a",
+   "name": "曙改",
+   "stype": 2,
+   "next": {
+    "id": 665,
+    "name": "曙改二",
+    "stype": 2,
+    "level": 82,
+    "ammo": 230,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 15
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     }
+    ]
+   }
+  },
+  "233": {
+   "code": "070a",
+   "name": "潮改",
+   "stype": 2,
+   "next": {
+    "id": 407,
+    "name": "潮改二",
+    "stype": 2,
+    "level": 60,
+    "ammo": 30,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "234": {
+   "code": "071a",
+   "name": "晓改",
+   "stype": 2,
+   "next": {
+    "id": 437,
+    "name": "晓改二",
+    "stype": 2,
+    "level": 70,
+    "ammo": 190,
+    "steel": 190,
+    "forward": true,
+    "items": []
+   }
+  },
+  "235": {
+   "code": "072a",
+   "name": "响改",
+   "stype": 2,
+   "next": {
+    "id": 147,
+    "name": "信赖",
+    "stype": 2,
+    "level": 70,
+    "ammo": 200,
+    "steel": 240,
+    "forward": true,
+    "items": []
+   }
+  },
+  "238": {
+   "code": "075a",
+   "name": "初春改",
+   "stype": 2,
+   "next": {
+    "id": 326,
+    "name": "初春改二",
+    "stype": 2,
+    "level": 65,
+    "ammo": 200,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "241": {
+   "code": "078a",
+   "name": "初霜改",
+   "stype": 2,
+   "next": {
+    "id": 419,
+    "name": "初霜改二",
+    "stype": 2,
+    "level": 70,
+    "ammo": 230,
+    "steel": 220,
+    "forward": true,
+    "items": []
+   }
+  },
+  "242": {
+   "code": "079a",
+   "name": "白露改",
+   "stype": 2,
+   "next": {
+    "id": 497,
+    "name": "白露改二",
+    "stype": 2,
+    "level": 77,
+    "ammo": 200,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "243": {
+   "code": "080a",
+   "name": "时雨改",
+   "stype": 2,
+   "next": {
+    "id": 145,
+    "name": "时雨改二",
+    "stype": 2,
+    "level": 60,
+    "ammo": 200,
+    "steel": 180,
+    "forward": true,
+    "items": []
+   }
+  },
+  "244": {
+   "code": "081a",
+   "name": "村雨改",
+   "stype": 2,
+   "next": {
+    "id": 498,
+    "name": "村雨改二",
+    "stype": 2,
+    "level": 70,
+    "ammo": 200,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "245": {
+   "code": "082a",
+   "name": "夕立改",
+   "stype": 2,
+   "next": {
+    "id": 144,
+    "name": "夕立改二",
+    "stype": 2,
+    "level": 55,
+    "ammo": 200,
+    "steel": 180,
+    "forward": true,
+    "items": []
+   }
+  },
+  "246": {
+   "code": "083a",
+   "name": "五月雨改",
+   "stype": 2,
+   "next": {
+    "id": 757,
+    "name": "五月雨改补",
+    "stype": 2,
+    "level": 57,
+    "ammo": 270,
+    "steel": 170,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 27
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 27
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:40:2",
+      "name": "25mm三连装机铳(★+2以上)",
+      "equipId": 40,
+      "starMin": 2,
+      "count": 3
+     }
+    ]
+   }
+  },
+  "248": {
+   "code": "085a",
+   "name": "朝潮改",
+   "stype": 2,
+   "next": {
+    "id": 463,
+    "name": "朝潮改二",
+    "stype": 2,
+    "level": 70,
+    "ammo": 360,
+    "steel": 390,
+    "forward": true,
+    "items": []
+   }
+  },
+  "249": {
+   "code": "086a",
+   "name": "大潮改",
+   "stype": 2,
+   "next": {
+    "id": 199,
+    "name": "大潮改二",
+    "stype": 2,
+    "level": 65,
+    "ammo": 200,
+    "steel": 270,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "250": {
+   "code": "087a",
+   "name": "满潮改",
+   "stype": 2,
+   "next": {
+    "id": 489,
+    "name": "满潮改二",
+    "stype": 2,
+    "level": 77,
+    "ammo": 390,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "251": {
+   "code": "088a",
+   "name": "荒潮改",
+   "stype": 2,
+   "next": {
+    "id": 490,
+    "name": "荒潮改二",
+    "stype": 2,
+    "level": 67,
+    "ammo": 220,
+    "steel": 280,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "252": {
+   "code": "089a",
+   "name": "霰改",
+   "stype": 2,
+   "next": {
+    "id": 198,
+    "name": "霰改二",
+    "stype": 2,
+    "level": 63,
+    "ammo": 390,
+    "steel": 270,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "253": {
+   "code": "090a",
+   "name": "霞改",
+   "stype": 2,
+   "next": {
+    "id": 464,
+    "name": "霞改二",
+    "stype": 2,
+    "level": 75,
+    "ammo": 300,
+    "steel": 390,
+    "forward": true,
+    "items": []
+   }
+  },
+  "254": {
+   "code": "031a",
+   "name": "睦月改",
+   "stype": 2,
+   "next": {
+    "id": 434,
+    "name": "睦月改二",
+    "stype": 2,
+    "level": 65,
+    "ammo": 100,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "255": {
+   "code": "032a",
+   "name": "如月改",
+   "stype": 2,
+   "next": {
+    "id": 435,
+    "name": "如月改二",
+    "stype": 2,
+    "level": 65,
+    "ammo": 100,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "256": {
+   "code": "033a",
+   "name": "皋月改",
+   "stype": 2,
+   "next": {
+    "id": 418,
+    "name": "皋月改二",
+    "stype": 2,
+    "level": 75,
+    "ammo": 270,
+    "steel": 330,
+    "forward": true,
+    "items": []
+   }
+  },
+  "257": {
+   "code": "034a",
+   "name": "文月改",
+   "stype": 2,
+   "next": {
+    "id": 548,
+    "name": "文月改二",
+    "stype": 2,
+    "level": 77,
+    "ammo": 280,
+    "steel": 320,
+    "forward": true,
+    "items": []
+   }
+  },
+  "262": {
+   "code": "052a",
+   "name": "古鹰改",
+   "stype": 5,
+   "next": {
+    "id": 416,
+    "name": "古鹰改二",
+    "stype": 5,
+    "level": 65,
+    "ammo": 480,
+    "steel": 380,
+    "forward": true,
+    "items": []
+   }
+  },
+  "263": {
+   "code": "053a",
+   "name": "加古改",
+   "stype": 5,
+   "next": {
+    "id": 417,
+    "name": "加古改二",
+    "stype": 5,
+    "level": 65,
+    "ammo": 480,
+    "steel": 380,
+    "forward": true,
+    "items": []
+   }
+  },
+  "264": {
+   "code": "054a",
+   "name": "青叶改",
+   "stype": 5,
+   "next": {
+    "id": 753,
+    "name": "青叶改侦",
+    "stype": 5,
+    "level": 77,
+    "ammo": 680,
+    "steel": 760,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 36
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 120
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 4
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:129:10",
+      "name": "熟练见张员(★MAX)",
+      "equipId": 129,
+      "starMin": 10,
+      "count": 2
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:30:4",
+      "name": "21号对空电探(★+4以上)",
+      "equipId": 30,
+      "starMin": 4,
+      "count": 1
+     }
+    ]
+   }
+  },
+  "265": {
+   "code": "055a",
+   "name": "妙高改",
+   "stype": 5,
+   "next": {
+    "id": 319,
+    "name": "妙高改二",
+    "stype": 5,
+    "level": 70,
+    "ammo": 900,
+    "steel": 800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "266": {
+   "code": "056a",
+   "name": "那智改",
+   "stype": 5,
+   "next": {
+    "id": 192,
+    "name": "那智改二",
+    "stype": 5,
+    "level": 65,
+    "ammo": 900,
+    "steel": 800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "267": {
+   "code": "057a",
+   "name": "足柄改",
+   "stype": 5,
+   "next": {
+    "id": 193,
+    "name": "足柄改二",
+    "stype": 5,
+    "level": 65,
+    "ammo": 900,
+    "steel": 800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "268": {
+   "code": "058a",
+   "name": "羽黑改",
+   "stype": 5,
+   "next": {
+    "id": 194,
+    "name": "羽黑改二",
+    "stype": 5,
+    "level": 65,
+    "ammo": 900,
+    "steel": 800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "271": {
+   "code": "061a",
+   "name": "摩耶改",
+   "stype": 5,
+   "next": {
+    "id": 428,
+    "name": "摩耶改二",
+    "stype": 5,
+    "level": 75,
+    "ammo": 1150,
+    "steel": 750,
+    "forward": true,
+    "items": []
+   }
+  },
+  "272": {
+   "code": "062a",
+   "name": "鸟海改",
+   "stype": 5,
+   "next": {
+    "id": 427,
+    "name": "鸟海改二",
+    "stype": 5,
+    "level": 65,
+    "ammo": 1300,
+    "steel": 650,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "273": {
+   "code": "063a",
+   "name": "利根改",
+   "stype": 5,
+   "next": {
+    "id": 188,
+    "name": "利根改二",
+    "stype": 6,
+    "level": 70,
+    "ammo": 700,
+    "steel": 1000,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "274": {
+   "code": "064a",
+   "name": "筑摩改",
+   "stype": 5,
+   "next": {
+    "id": 189,
+    "name": "筑摩改二",
+    "stype": 6,
+    "level": 70,
+    "ammo": 700,
+    "steel": 1000,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "275": {
+   "code": "001a",
+   "name": "长门改",
+   "stype": 9,
+   "next": {
+    "id": 541,
+    "name": "长门改二",
+    "stype": 9,
+    "level": 88,
+    "ammo": 8800,
+    "steel": 9200,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "276": {
+   "code": "002a",
+   "name": "陆奥改",
+   "stype": 9,
+   "next": {
+    "id": 573,
+    "name": "陆奥改二",
+    "stype": 9,
+    "level": 89,
+    "ammo": 8800,
+    "steel": 9200,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "277": {
+   "code": "006a",
+   "name": "赤城改",
+   "stype": 11,
+   "next": {
+    "id": 594,
+    "name": "赤城改二",
+    "stype": 11,
+    "level": 90,
+    "ammo": 4500,
+    "steel": 8500,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 100
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "aviationMat",
+      "name": "新型航空兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "278": {
+   "code": "007a",
+   "name": "加贺改",
+   "stype": 11,
+   "next": {
+    "id": 698,
+    "name": "加贺改二",
+    "stype": 11,
+    "level": 82,
+    "ammo": 4700,
+    "steel": 8800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 120
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "aviationMat",
+      "name": "新型航空兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "279": {
+   "code": "008a",
+   "name": "苍龙改",
+   "stype": 11,
+   "next": {
+    "id": 197,
+    "name": "苍龙改二",
+    "stype": 11,
+    "level": 78,
+    "ammo": 1700,
+    "steel": 1200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "280": {
+   "code": "009a",
+   "name": "飞龙改",
+   "stype": 11,
+   "next": {
+    "id": 196,
+    "name": "飞龙改二",
+    "stype": 11,
+    "level": 77,
+    "ammo": 1700,
+    "steel": 1200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "281": {
+   "code": "030a",
+   "name": "龙骧改",
+   "stype": 7,
+   "next": {
+    "id": 157,
+    "name": "龙骧改二",
+    "stype": 7,
+    "level": 75,
+    "ammo": 600,
+    "steel": 600,
+    "forward": true,
+    "items": []
+   }
+  },
+  "284": {
+   "code": "066a",
+   "name": "隼鹰改",
+   "stype": 7,
+   "next": {
+    "id": 408,
+    "name": "隼鹰改二",
+    "stype": 7,
+    "level": 80,
+    "ammo": 1400,
+    "steel": 900,
+    "forward": true,
+    "items": []
+   }
+  },
+  "285": {
+   "code": "025a",
+   "name": "凤翔改",
+   "stype": 7,
+   "next": {
+    "id": 894,
+    "name": "凤翔改二",
+    "stype": 7,
+    "level": 91,
+    "ammo": 560,
+    "steel": 800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "286": {
+   "code": "026a",
+   "name": "扶桑改",
+   "stype": 10,
+   "next": {
+    "id": 411,
+    "name": "扶桑改二",
+    "stype": 10,
+    "level": 80,
+    "ammo": 2400,
+    "steel": 3500,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "287": {
+   "code": "027a",
+   "name": "山城改",
+   "stype": 10,
+   "next": {
+    "id": 412,
+    "name": "山城改二",
+    "stype": 10,
+    "level": 80,
+    "ammo": 2400,
+    "steel": 3500,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "288": {
+   "code": "106a",
+   "name": "翔鹤改",
+   "stype": 11,
+   "next": {
+    "id": 461,
+    "name": "翔鹤改二",
+    "stype": 11,
+    "level": 80,
+    "ammo": 1200,
+    "steel": 3700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "289": {
+   "code": "109a",
+   "name": "鬼怒改",
+   "stype": 3,
+   "next": {
+    "id": 487,
+    "name": "鬼怒改二",
+    "stype": 3,
+    "level": 75,
+    "ammo": 350,
+    "steel": 580,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "290": {
+   "code": "110a",
+   "name": "阿武隈改",
+   "stype": 3,
+   "next": {
+    "id": 200,
+    "name": "阿武隈改二",
+    "stype": 3,
+    "level": 75,
+    "ammo": 400,
+    "steel": 550,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "291": {
+   "code": "104a",
+   "name": "千岁航改",
+   "stype": 7,
+   "next": {
+    "id": 296,
+    "name": "千岁航改二",
+    "stype": 7,
+    "level": 50,
+    "ammo": 370,
+    "steel": 430,
+    "forward": true,
+    "items": []
+   }
+  },
+  "292": {
+   "code": "105a",
+   "name": "千代田航改",
+   "stype": 7,
+   "next": {
+    "id": 297,
+    "name": "千代田航改二",
+    "stype": 7,
+    "level": 50,
+    "ammo": 370,
+    "steel": 430,
+    "forward": true,
+    "items": []
+   }
+  },
+  "293": {
+   "code": "111a",
+   "name": "夕张改",
+   "stype": 3,
+   "next": {
+    "id": 622,
+    "name": "夕张改二",
+    "stype": 3,
+    "level": 84,
+    "ammo": 800,
+    "steel": 720,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "295": {
+   "code": "120a",
+   "name": "衣笠改",
+   "stype": 5,
+   "next": {
+    "id": 142,
+    "name": "衣笠改二",
+    "stype": 5,
+    "level": 55,
+    "ammo": 480,
+    "steel": 380,
+    "forward": true,
+    "items": []
+   }
+  },
+  "299": {
+   "code": "493",
+   "name": "巫喙鲈",
+   "stype": 13,
+   "next": {
+    "id": 715,
+    "name": "巫喙鲈改",
+    "stype": 13,
+    "level": 50,
+    "ammo": 200,
+    "steel": 140,
+    "forward": true,
+    "items": []
+   }
+  },
+  "301": {
+   "code": "132a",
+   "name": "秋云改",
+   "stype": 2,
+   "next": {
+    "id": 648,
+    "name": "秋云改二",
+    "stype": 2,
+    "level": 74,
+    "ammo": 450,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "302": {
+   "code": "133a",
+   "name": "夕云改",
+   "stype": 2,
+   "next": {
+    "id": 542,
+    "name": "夕云改二",
+    "stype": 2,
+    "level": 75,
+    "ammo": 390,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "303": {
+   "code": "134a",
+   "name": "卷云改",
+   "stype": 2,
+   "next": {
+    "id": 563,
+    "name": "卷云改二",
+    "stype": 2,
+    "level": 75,
+    "ammo": 390,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "304": {
+   "code": "135a",
+   "name": "长波改",
+   "stype": 2,
+   "next": {
+    "id": 543,
+    "name": "长波改二",
+    "stype": 2,
+    "level": 75,
+    "ammo": 390,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "306": {
+   "code": "138a",
+   "name": "能代改",
+   "stype": 3,
+   "next": {
+    "id": 662,
+    "name": "能代改二",
+    "stype": 3,
+    "level": 85,
+    "ammo": 880,
+    "steel": 970,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 77
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 80
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "307": {
+   "code": "139a",
+   "name": "矢矧改",
+   "stype": 3,
+   "next": {
+    "id": 663,
+    "name": "矢矧改二",
+    "stype": 3,
+    "level": 88,
+    "ammo": 980,
+    "steel": 980,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 88
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 88
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "310": {
+   "code": "174a",
+   "name": "Z1改",
+   "stype": 2,
+   "next": {
+    "id": 179,
+    "name": "Z1zwei",
+    "stype": 2,
+    "level": 70,
+    "ammo": 300,
+    "steel": 350,
+    "forward": true,
+    "items": []
+   }
+  },
+  "311": {
+   "code": "175a",
+   "name": "Z3改",
+   "stype": 2,
+   "next": {
+    "id": 180,
+    "name": "Z3zwei",
+    "stype": 2,
+    "level": 70,
+    "ammo": 300,
+    "steel": 350,
+    "forward": true,
+    "items": []
+   }
+  },
+  "312": {
+   "code": "170a",
+   "name": "滨风改",
+   "stype": 2,
+   "next": {
+    "id": 558,
+    "name": "滨风乙改",
+    "stype": 2,
+    "level": 67,
+    "ammo": 480,
+    "steel": 300,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 40
+     }
+    ]
+   }
+  },
+  "313": {
+   "code": "169a",
+   "name": "谷风改",
+   "stype": 2,
+   "next": {
+    "id": 559,
+    "name": "谷风丁改",
+    "stype": 2,
+    "level": 70,
+    "ammo": 680,
+    "steel": 360,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 50
+     }
+    ]
+   }
+  },
+  "316": {
+   "code": "181a",
+   "name": "天津风改",
+   "stype": 2,
+   "next": {
+    "id": 951,
+    "name": "天津风改二",
+    "stype": 2,
+    "level": 73,
+    "ammo": 460,
+    "steel": 770,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 65
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "317": {
+   "code": "168a",
+   "name": "浦风改",
+   "stype": 2,
+   "next": {
+    "id": 556,
+    "name": "浦风丁改",
+    "stype": 2,
+    "level": 69,
+    "ammo": 470,
+    "steel": 330,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 40
+     }
+    ]
+   }
+  },
+  "318": {
+   "code": "190",
+   "name": "龙凤改",
+   "stype": 7,
+   "next": {
+    "id": 883,
+    "name": "龙凤改二戊",
+    "stype": 7,
+    "level": 80,
+    "ammo": 1700,
+    "steel": 1900,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "320": {
+   "code": "167a",
+   "name": "矶风改",
+   "stype": 2,
+   "next": {
+    "id": 557,
+    "name": "矶风乙改",
+    "stype": 2,
+    "level": 68,
+    "ammo": 480,
+    "steel": 300,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 40
+     }
+    ]
+   }
+  },
+  "322": {
+   "code": "186a",
+   "name": "时津风改",
+   "stype": 2,
+   "next": {
+    "id": 980,
+    "name": "时津风改二",
+    "stype": 2,
+    "level": 88,
+    "ammo": 460,
+    "steel": 580,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 15
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "323": {
+   "code": "205a",
+   "name": "春雨改",
+   "stype": 2,
+   "next": {
+    "id": 975,
+    "name": "春雨改二",
+    "stype": 2,
+    "level": 78,
+    "ammo": 190,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 15
+     },
+     {
+      "kind": "material",
+      "key": "screw",
+      "name": "改修资材",
+      "count": 5
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "324": {
+   "code": "209a",
+   "name": "早霜改",
+   "stype": 2,
+   "next": {
+    "id": 956,
+    "name": "早霜改二",
+    "stype": 2,
+    "level": 78,
+    "ammo": 390,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "325": {
+   "code": "210a",
+   "name": "清霜改",
+   "stype": 2,
+   "next": {
+    "id": 955,
+    "name": "清霜改二",
+    "stype": 2,
+    "level": 78,
+    "ammo": 390,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "330": {
+   "code": "221a",
+   "name": "秋月改",
+   "stype": 2,
+   "next": {
+    "id": 963,
+    "name": "秋月改二",
+    "stype": 2,
+    "level": 85,
+    "ammo": 380,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "331": {
+   "code": "202",
+   "name": "天城",
+   "stype": 11,
+   "next": {
+    "id": 429,
+    "name": "天城改",
+    "stype": 11,
+    "level": 50,
+    "ammo": 1000,
+    "steel": 750,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "332": {
+   "code": "203",
+   "name": "葛城",
+   "stype": 11,
+   "next": {
+    "id": 430,
+    "name": "葛城改",
+    "stype": 11,
+    "level": 50,
+    "ammo": 1000,
+    "steel": 750,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "334": {
+   "code": "231a",
+   "name": "U-511改",
+   "stype": 13,
+   "next": {
+    "id": 436,
+    "name": "吕500",
+    "stype": 13,
+    "level": 55,
+    "ammo": 270,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "344": {
+   "code": "225a",
+   "name": "朝霜改",
+   "stype": 2,
+   "next": {
+    "id": 578,
+    "name": "朝霜改二",
+    "stype": 2,
+    "level": 77,
+    "ammo": 390,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "345": {
+   "code": "224a",
+   "name": "高波改",
+   "stype": 2,
+   "next": {
+    "id": 649,
+    "name": "高波改二",
+    "stype": 2,
+    "level": 79,
+    "ammo": 390,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "349": {
+   "code": "253a",
+   "name": "风云改",
+   "stype": 2,
+   "next": {
+    "id": 564,
+    "name": "风云改二",
+    "stype": 2,
+    "level": 75,
+    "ammo": 390,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "350": {
+   "code": "258a",
+   "name": "海风改",
+   "stype": 2,
+   "next": {
+    "id": 587,
+    "name": "海风改二",
+    "stype": 2,
+    "level": 82,
+    "ammo": 390,
+    "steel": 360,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "351": {
+   "code": "259a",
+   "name": "江风改",
+   "stype": 2,
+   "next": {
+    "id": 469,
+    "name": "江风改二",
+    "stype": 2,
+    "level": 75,
+    "ammo": 390,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "354": {
+   "code": "254a",
+   "name": "岚改",
+   "stype": 2,
+   "next": {
+    "id": 755,
+    "name": "岚改袭",
+    "stype": 2,
+    "level": 74,
+    "ammo": 480,
+    "steel": 440,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 16
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 32
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 2
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:28:4",
+      "name": "22号对水上电探(★+4以上)",
+      "equipId": 28,
+      "starMin": 4,
+      "count": 1
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:266:4",
+      "name": "12.7cm连装炮C型改二(★+4以上)",
+      "equipId": 266,
+      "starMin": 4,
+      "count": 2
+     }
+    ]
+   }
+  },
+  "355": {
+   "code": "255a",
+   "name": "萩风改",
+   "stype": 2,
+   "next": {
+    "id": 756,
+    "name": "萩风改侦",
+    "stype": 2,
+    "level": 74,
+    "ammo": 440,
+    "steel": 480,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 16
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 32
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 2
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:28:4",
+      "name": "22号对水上电探(★+4以上)",
+      "equipId": 28,
+      "starMin": 4,
+      "count": 1
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:27:8",
+      "name": "13号对空电探(★+8以上)",
+      "equipId": 27,
+      "starMin": 8,
+      "count": 1
+     }
+    ]
+   }
+  },
+  "357": {
+   "code": "223a",
+   "name": "初月改",
+   "stype": 2,
+   "next": {
+    "id": 968,
+    "name": "初月改二",
+    "stype": 2,
+    "level": 88,
+    "ammo": 380,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "358": {
+   "code": "248a",
+   "name": "扎拉改",
+   "stype": 5,
+   "next": {
+    "id": 496,
+    "name": "扎拉due",
+    "stype": 5,
+    "level": 88,
+    "ammo": 1500,
+    "steel": 1600,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "359": {
+   "code": "252a",
+   "name": "冲波改",
+   "stype": 2,
+   "next": {
+    "id": 569,
+    "name": "冲波改二",
+    "stype": 2,
+    "level": 79,
+    "ammo": 390,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 80
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "362": {
+   "code": "256a",
+   "name": "亲潮改",
+   "stype": 2,
+   "next": {
+    "id": 670,
+    "name": "亲潮改二",
+    "stype": 2,
+    "level": 74,
+    "ammo": 460,
+    "steel": 380,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "368": {
+   "code": "286a",
+   "name": "浦波改",
+   "stype": 2,
+   "next": {
+    "id": 647,
+    "name": "浦波改二",
+    "stype": 2,
+    "level": 78,
+    "ammo": 350,
+    "steel": 420,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "369": {
+   "code": "257a",
+   "name": "山风改",
+   "stype": 2,
+   "next": {
+    "id": 588,
+    "name": "山风改二",
+    "stype": 2,
+    "level": 83,
+    "ammo": 390,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "373": {
+   "code": "285a",
+   "name": "藤波改",
+   "stype": 2,
+   "next": {
+    "id": 981,
+    "name": "藤波改二",
+    "stype": 2,
+    "level": 78,
+    "ammo": 350,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 65
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "380": {
+   "code": "326a",
+   "name": "大鹰改",
+   "stype": 7,
+   "next": {
+    "id": 529,
+    "name": "大鹰改二",
+    "stype": 7,
+    "level": 85,
+    "ammo": 980,
+    "steel": 720,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "381": {
+   "code": "324a",
+   "name": "神鹰改",
+   "stype": 7,
+   "next": {
+    "id": 536,
+    "name": "神鹰改二",
+    "stype": 7,
+    "level": 85,
+    "ammo": 1170,
+    "steel": 770,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 40
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "382": {
+   "code": "484a",
+   "name": "云鹰改",
+   "stype": 7,
+   "next": {
+    "id": 889,
+    "name": "云鹰改二",
+    "stype": 7,
+    "level": 85,
+    "ammo": 980,
+    "steel": 740,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 64
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "390": {
+   "code": "279a",
+   "name": "天雾改",
+   "stype": 2,
+   "next": {
+    "id": 903,
+    "name": "天雾改二",
+    "stype": 2,
+    "level": 84,
+    "ammo": 480,
+    "steel": 330,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "391": {
+   "code": "280a",
+   "name": "狭雾改",
+   "stype": 2,
+   "next": {
+    "id": 902,
+    "name": "狭雾改二",
+    "stype": 2,
+    "level": 84,
+    "ammo": 480,
+    "steel": 330,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 38
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "392": {
+   "code": "292a",
+   "name": "黎塞留改",
+   "stype": 8,
+   "next": {
+    "id": 969,
+    "name": "黎塞留 Deux",
+    "stype": 8,
+    "level": 85,
+    "ammo": 9600,
+    "steel": 9200,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "tech",
+      "name": "海外舰最新技术",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 120
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     }
+    ]
+   }
+  },
+  "396": {
+   "code": "344a",
+   "name": "甘比尔湾改",
+   "stype": 7,
+   "next": {
+    "id": 707,
+    "name": "甘比尔湾Mk.II",
+    "stype": 7,
+    "level": 73,
+    "ammo": 1025,
+    "steel": 1122,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 73
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 60
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "399": {
+   "code": "127a",
+   "name": "伊58改",
+   "stype": 14,
+   "next": {
+    "id": 754,
+    "name": "伊58改哨",
+    "stype": 14,
+    "level": 84,
+    "ammo": 380,
+    "steel": 480,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 2
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:210:0",
+      "name": "潜水艇搭载电探&防水式望远镜",
+      "equipId": 210,
+      "starMin": 0,
+      "count": 2
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:522:4",
+      "name": "零式小型水上机(★+4以上)",
+      "equipId": 522,
+      "starMin": 4,
+      "count": 1
+     }
+    ]
+   }
+  },
+  "404": {
+   "code": "201",
+   "name": "云龙",
+   "stype": 11,
+   "next": {
+    "id": 406,
+    "name": "云龙改",
+    "stype": 11,
+    "level": 50,
+    "ammo": 1000,
+    "steel": 750,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "405": {
+   "code": "205",
+   "name": "春雨",
+   "stype": 2,
+   "next": {
+    "id": 323,
+    "name": "春雨改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 120,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "409": {
+   "code": "209",
+   "name": "早霜",
+   "stype": 2,
+   "next": {
+    "id": 324,
+    "name": "早霜改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "410": {
+   "code": "210",
+   "name": "清霜",
+   "stype": 2,
+   "next": {
+    "id": 325,
+    "name": "清霜改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "411": {
+   "code": "211",
+   "name": "扶桑改二",
+   "stype": 10,
+   "next": {
+    "id": 748,
+    "name": "扶桑改二补",
+    "stype": 10,
+    "level": 92,
+    "ammo": 3200,
+    "steel": 5400,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 48
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 188
+     },
+     {
+      "kind": "material",
+      "key": "aviationMat",
+      "name": "新型航空兵装资材",
+      "count": 3
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 3
+     }
+    ]
+   }
+  },
+  "412": {
+   "code": "212",
+   "name": "山城改二",
+   "stype": 10,
+   "next": {
+    "id": 749,
+    "name": "山城改二补",
+    "stype": 10,
+    "level": 92,
+    "ammo": 3200,
+    "steel": 5400,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 48
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 188
+     },
+     {
+      "kind": "material",
+      "key": "aviationMat",
+      "name": "新型航空兵装资材",
+      "count": 3
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 3
+     }
+    ]
+   }
+  },
+  "413": {
+   "code": "213",
+   "name": "朝云",
+   "stype": 2,
+   "next": {
+    "id": 327,
+    "name": "朝云改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "414": {
+   "code": "214",
+   "name": "山云",
+   "stype": 2,
+   "next": {
+    "id": 328,
+    "name": "山云改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "415": {
+   "code": "215",
+   "name": "野分",
+   "stype": 2,
+   "next": {
+    "id": 329,
+    "name": "野分改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "421": {
+   "code": "221",
+   "name": "秋月",
+   "stype": 2,
+   "next": {
+    "id": 330,
+    "name": "秋月改",
+    "stype": 2,
+    "level": 40,
+    "ammo": 270,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "422": {
+   "code": "222",
+   "name": "照月",
+   "stype": 2,
+   "next": {
+    "id": 346,
+    "name": "照月改",
+    "stype": 2,
+    "level": 40,
+    "ammo": 270,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "423": {
+   "code": "223",
+   "name": "初月",
+   "stype": 2,
+   "next": {
+    "id": 357,
+    "name": "初月改",
+    "stype": 2,
+    "level": 40,
+    "ammo": 270,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "424": {
+   "code": "224",
+   "name": "高波",
+   "stype": 2,
+   "next": {
+    "id": 345,
+    "name": "高波改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 130,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "425": {
+   "code": "225",
+   "name": "朝霜",
+   "stype": 2,
+   "next": {
+    "id": 344,
+    "name": "朝霜改",
+    "stype": 2,
+    "level": 45,
+    "ammo": 170,
+    "steel": 150,
+    "forward": true,
+    "items": []
+   }
+  },
+  "426": {
+   "code": "226",
+   "name": "吹雪改二",
+   "stype": 2,
+   "next": {
+    "id": 1035,
+    "name": "吹雪改三",
+    "stype": 2,
+    "level": 95,
+    "ammo": 980,
+    "steel": 480,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 5
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 800
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 280
+     }
+    ]
+   }
+  },
+  "431": {
+   "code": "231",
+   "name": "U-511",
+   "stype": 13,
+   "next": {
+    "id": 334,
+    "name": "U-511改",
+    "stype": 13,
+    "level": 35,
+    "ammo": 270,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "432": {
+   "code": "232",
+   "name": "齐柏林伯爵",
+   "stype": 11,
+   "next": {
+    "id": 353,
+    "name": "齐柏林伯爵改",
+    "stype": 11,
+    "level": 50,
+    "ammo": 900,
+    "steel": 1300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "433": {
+   "code": "233",
+   "name": "萨拉托加",
+   "stype": 11,
+   "next": {
+    "id": 438,
+    "name": "萨拉托加改",
+    "stype": 11,
+    "level": 40,
+    "ammo": 800,
+    "steel": 1100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "438": {
+   "code": "238",
+   "name": "萨拉托加改",
+   "stype": 11,
+   "next": {
+    "id": 545,
+    "name": "萨拉托加Mk.II",
+    "stype": 11,
+    "level": 85,
+    "ammo": 2500,
+    "steel": 5500,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "439": {
+   "code": "239",
+   "name": "厌战",
+   "stype": 9,
+   "next": {
+    "id": 364,
+    "name": "厌战改",
+    "stype": 9,
+    "level": 75,
+    "ammo": 1100,
+    "steel": 1200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "440": {
+   "code": "240",
+   "name": "衣阿华",
+   "stype": 8,
+   "next": {
+    "id": 360,
+    "name": "衣阿华改",
+    "stype": 8,
+    "level": 50,
+    "ammo": 3400,
+    "steel": 2800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "441": {
+   "code": "241",
+   "name": "利托里奥",
+   "stype": 8,
+   "next": {
+    "id": 446,
+    "name": "意大利",
+    "stype": 8,
+    "level": 35,
+    "ammo": 1500,
+    "steel": 900,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "442": {
+   "code": "242",
+   "name": "罗马",
+   "stype": 8,
+   "next": {
+    "id": 447,
+    "name": "罗马改",
+    "stype": 8,
+    "level": 35,
+    "ammo": 1500,
+    "steel": 900,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "443": {
+   "code": "243",
+   "name": "西南风",
+   "stype": 2,
+   "next": {
+    "id": 347,
+    "name": "西南风改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 170,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "444": {
+   "code": "244",
+   "name": "天鹰",
+   "stype": 11,
+   "next": {
+    "id": 365,
+    "name": "天鹰改",
+    "stype": 11,
+    "level": 45,
+    "ammo": 880,
+    "steel": 1000,
+    "forward": true,
+    "items": []
+   }
+  },
+  "445": {
+   "code": "245",
+   "name": "秋津洲",
+   "stype": 16,
+   "next": {
+    "id": 450,
+    "name": "秋津洲改",
+    "stype": 16,
+    "level": 35,
+    "ammo": 700,
+    "steel": 350,
+    "forward": true,
+    "items": []
+   }
+  },
+  "448": {
+   "code": "248",
+   "name": "扎拉",
+   "stype": 5,
+   "next": {
+    "id": 358,
+    "name": "扎拉改",
+    "stype": 5,
+    "level": 40,
+    "ammo": 420,
+    "steel": 280,
+    "forward": true,
+    "items": []
+   }
+  },
+  "449": {
+   "code": "249",
+   "name": "波拉",
+   "stype": 5,
+   "next": {
+    "id": 361,
+    "name": "波拉改",
+    "stype": 5,
+    "level": 40,
+    "ammo": 440,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "451": {
+   "code": "251",
+   "name": "瑞穗",
+   "stype": 16,
+   "next": {
+    "id": 348,
+    "name": "瑞穗改",
+    "stype": 16,
+    "level": 40,
+    "ammo": 220,
+    "steel": 160,
+    "forward": true,
+    "items": []
+   }
+  },
+  "452": {
+   "code": "252",
+   "name": "冲波",
+   "stype": 2,
+   "next": {
+    "id": 359,
+    "name": "冲波改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 130,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "453": {
+   "code": "253",
+   "name": "风云",
+   "stype": 2,
+   "next": {
+    "id": 349,
+    "name": "风云改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 140,
+    "steel": 120,
+    "forward": true,
+    "items": []
+   }
+  },
+  "454": {
+   "code": "254",
+   "name": "岚",
+   "stype": 2,
+   "next": {
+    "id": 354,
+    "name": "岚改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "455": {
+   "code": "255",
+   "name": "萩风",
+   "stype": 2,
+   "next": {
+    "id": 355,
+    "name": "萩风改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "456": {
+   "code": "256",
+   "name": "亲潮",
+   "stype": 2,
+   "next": {
+    "id": 362,
+    "name": "亲潮改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "457": {
+   "code": "257",
+   "name": "山风",
+   "stype": 2,
+   "next": {
+    "id": 369,
+    "name": "山风改",
+    "stype": 2,
+    "level": 45,
+    "ammo": 180,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "458": {
+   "code": "258",
+   "name": "海风",
+   "stype": 2,
+   "next": {
+    "id": 350,
+    "name": "海风改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 150,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "459": {
+   "code": "259",
+   "name": "江风",
+   "stype": 2,
+   "next": {
+    "id": 351,
+    "name": "江风改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 150,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "460": {
+   "code": "260",
+   "name": "速吸",
+   "stype": 22,
+   "next": {
+    "id": 352,
+    "name": "速吸改",
+    "stype": 22,
+    "level": 25,
+    "ammo": 200,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "461": {
+   "code": "261",
+   "name": "翔鹤改二",
+   "stype": 11,
+   "next": {
+    "id": 466,
+    "name": "翔鹤改二甲",
+    "stype": 18,
+    "level": 88,
+    "ammo": 1700,
+    "steel": 5700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "462": {
+   "code": "262",
+   "name": "瑞鹤改二",
+   "stype": 11,
+   "next": {
+    "id": 467,
+    "name": "瑞鹤改二甲",
+    "stype": 18,
+    "level": 90,
+    "ammo": 1700,
+    "steel": 5750,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "463": {
+   "code": "263",
+   "name": "朝潮改二",
+   "stype": 2,
+   "next": {
+    "id": 468,
+    "name": "朝潮改二丁",
+    "stype": 2,
+    "level": 85,
+    "ammo": 390,
+    "steel": 360,
+    "forward": true,
+    "items": []
+   }
+  },
+  "464": {
+   "code": "264",
+   "name": "霞改二",
+   "stype": 2,
+   "next": {
+    "id": 470,
+    "name": "霞改二乙",
+    "stype": 2,
+    "level": 88,
+    "ammo": 390,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "465": {
+   "code": "265",
+   "name": "鹿岛",
+   "stype": 21,
+   "next": {
+    "id": 356,
+    "name": "鹿岛改",
+    "stype": 21,
+    "level": 35,
+    "ammo": 120,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "466": {
+   "code": "266",
+   "name": "翔鹤改二甲",
+   "stype": 18,
+   "next": {
+    "id": 461,
+    "name": "翔鹤改二",
+    "stype": 11,
+    "level": 88,
+    "ammo": 1200,
+    "steel": 4500,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "467": {
+   "code": "267",
+   "name": "瑞鹤改二甲",
+   "stype": 18,
+   "next": {
+    "id": 462,
+    "name": "瑞鹤改二",
+    "stype": 11,
+    "level": 90,
+    "ammo": 1200,
+    "steel": 4550,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "468": {
+   "code": "268",
+   "name": "朝潮改二丁",
+   "stype": 2,
+   "next": {
+    "id": 463,
+    "name": "朝潮改二",
+    "stype": 2,
+    "level": 85,
+    "ammo": 360,
+    "steel": 390,
+    "forward": false,
+    "items": []
+   }
+  },
+  "470": {
+   "code": "270",
+   "name": "霞改二乙",
+   "stype": 2,
+   "next": {
+    "id": 464,
+    "name": "霞改二",
+    "stype": 2,
+    "level": 88,
+    "ammo": 300,
+    "steel": 390,
+    "forward": false,
+    "items": []
+   }
+  },
+  "471": {
+   "code": "271",
+   "name": "神风",
+   "stype": 2,
+   "next": {
+    "id": 476,
+    "name": "神风改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 130,
+    "steel": 80,
+    "forward": true,
+    "items": []
+   }
+  },
+  "472": {
+   "code": "272",
+   "name": "朝风",
+   "stype": 2,
+   "next": {
+    "id": 370,
+    "name": "朝风改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 150,
+    "steel": 80,
+    "forward": true,
+    "items": []
+   }
+  },
+  "473": {
+   "code": "273",
+   "name": "春风",
+   "stype": 2,
+   "next": {
+    "id": 363,
+    "name": "春风改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 110,
+    "steel": 80,
+    "forward": true,
+    "items": []
+   }
+  },
+  "474": {
+   "code": "274",
+   "name": "松风",
+   "stype": 2,
+   "next": {
+    "id": 371,
+    "name": "松风改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 130,
+    "steel": 80,
+    "forward": true,
+    "items": []
+   }
+  },
+  "475": {
+   "code": "275",
+   "name": "旗风",
+   "stype": 2,
+   "next": {
+    "id": 387,
+    "name": "旗风改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 130,
+    "steel": 80,
+    "forward": true,
+    "items": []
+   }
+  },
+  "479": {
+   "code": "279",
+   "name": "天雾",
+   "stype": 2,
+   "next": {
+    "id": 390,
+    "name": "天雾改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 170,
+    "steel": 130,
+    "forward": true,
+    "items": []
+   }
+  },
+  "480": {
+   "code": "280",
+   "name": "狭雾",
+   "stype": 2,
+   "next": {
+    "id": 391,
+    "name": "狭雾改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 130,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "481": {
+   "code": "281",
+   "name": "水无月",
+   "stype": 2,
+   "next": {
+    "id": 366,
+    "name": "水无月改",
+    "stype": 2,
+    "level": 20,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "483": {
+   "code": "283",
+   "name": "伊26",
+   "stype": 13,
+   "next": {
+    "id": 367,
+    "name": "伊26改",
+    "stype": 14,
+    "level": 50,
+    "ammo": 200,
+    "steel": 140,
+    "forward": true,
+    "items": []
+   }
+  },
+  "484": {
+   "code": "284",
+   "name": "滨波",
+   "stype": 2,
+   "next": {
+    "id": 680,
+    "name": "滨波改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 150,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "485": {
+   "code": "285",
+   "name": "藤波",
+   "stype": 2,
+   "next": {
+    "id": 373,
+    "name": "藤波改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 150,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "486": {
+   "code": "286",
+   "name": "浦波",
+   "stype": 2,
+   "next": {
+    "id": 368,
+    "name": "浦波改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 100,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "488": {
+   "code": "288",
+   "name": "由良改二",
+   "stype": 3,
+   "next": {
+    "id": 750,
+    "name": "由良改二侦",
+    "stype": 3,
+    "level": 93,
+    "ammo": 610,
+    "steel": 550,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 22
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 55
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 3
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:129:10",
+      "name": "熟练见张员(★MAX)",
+      "equipId": 129,
+      "starMin": 10,
+      "count": 1
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:30:4",
+      "name": "21号对空电探(★+4以上)",
+      "equipId": 30,
+      "starMin": 4,
+      "count": 1
+     }
+    ]
+   }
+  },
+  "491": {
+   "code": "291",
+   "name": "塔斯特司令官",
+   "stype": 16,
+   "next": {
+    "id": 372,
+    "name": "塔斯特司令官改",
+    "stype": 16,
+    "level": 40,
+    "ammo": 380,
+    "steel": 200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "492": {
+   "code": "292",
+   "name": "黎塞留",
+   "stype": 8,
+   "next": {
+    "id": 392,
+    "name": "黎塞留改",
+    "stype": 8,
+    "level": 45,
+    "ammo": 1600,
+    "steel": 2000,
+    "forward": true,
+    "items": []
+   }
+  },
+  "493": {
+   "code": "293",
+   "name": "伊400",
+   "stype": 14,
+   "next": {
+    "id": 606,
+    "name": "伊400改",
+    "stype": 14,
+    "level": 37,
+    "ammo": 100,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "494": {
+   "code": "294",
+   "name": "伊13",
+   "stype": 14,
+   "next": {
+    "id": 374,
+    "name": "伊13改",
+    "stype": 14,
+    "level": 45,
+    "ammo": 100,
+    "steel": 280,
+    "forward": true,
+    "items": []
+   }
+  },
+  "495": {
+   "code": "295",
+   "name": "伊14",
+   "stype": 14,
+   "next": {
+    "id": 375,
+    "name": "伊14改",
+    "stype": 14,
+    "level": 45,
+    "ammo": 100,
+    "steel": 280,
+    "forward": true,
+    "items": []
+   }
+  },
+  "499": {
+   "code": "299",
+   "name": "神威改",
+   "stype": 16,
+   "next": {
+    "id": 500,
+    "name": "神威改母",
+    "stype": 22,
+    "level": 60,
+    "ammo": 30,
+    "steel": 240,
+    "forward": true,
+    "items": []
+   }
+  },
+  "501": {
+   "code": "301",
+   "name": "最上改二",
+   "stype": 6,
+   "next": {
+    "id": 506,
+    "name": "最上改二特",
+    "stype": 6,
+    "level": 90,
+    "ammo": 1300,
+    "steel": 1700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 60
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 45
+     }
+    ]
+   }
+  },
+  "502": {
+   "code": "302",
+   "name": "三隈改二",
+   "stype": 6,
+   "next": {
+    "id": 507,
+    "name": "三隈改二特",
+    "stype": 16,
+    "level": 89,
+    "ammo": 1800,
+    "steel": 3800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 40
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 35
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "503": {
+   "code": "303",
+   "name": "铃谷改二",
+   "stype": 6,
+   "next": {
+    "id": 508,
+    "name": "铃谷航改二",
+    "stype": 7,
+    "level": 88,
+    "ammo": 800,
+    "steel": 4700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "504": {
+   "code": "304",
+   "name": "熊野改二",
+   "stype": 6,
+   "next": {
+    "id": 509,
+    "name": "熊野航改二",
+    "stype": 7,
+    "level": 88,
+    "ammo": 800,
+    "steel": 4700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "506": {
+   "code": "306",
+   "name": "最上改二特",
+   "stype": 6,
+   "next": {
+    "id": 501,
+    "name": "最上改二",
+    "stype": 6,
+    "level": 90,
+    "ammo": 1300,
+    "steel": 1700,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 40
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "507": {
+   "code": "307",
+   "name": "三隈改二特",
+   "stype": 16,
+   "next": {
+    "id": 502,
+    "name": "三隈改二",
+    "stype": 6,
+    "level": 89,
+    "ammo": 1300,
+    "steel": 1700,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 40
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "508": {
+   "code": "308",
+   "name": "铃谷航改二",
+   "stype": 7,
+   "next": {
+    "id": 503,
+    "name": "铃谷改二",
+    "stype": 6,
+    "level": 88,
+    "ammo": 1300,
+    "steel": 4500,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "509": {
+   "code": "309",
+   "name": "熊野航改二",
+   "stype": 7,
+   "next": {
+    "id": 504,
+    "name": "熊野改二",
+    "stype": 6,
+    "level": 88,
+    "ammo": 1300,
+    "steel": 4500,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "511": {
+   "code": "311",
+   "name": "甘古特",
+   "stype": 8,
+   "next": {
+    "id": 512,
+    "name": "十月革命",
+    "stype": 8,
+    "level": 45,
+    "ammo": 2400,
+    "steel": 2000,
+    "forward": true,
+    "items": []
+   }
+  },
+  "512": {
+   "code": "312",
+   "name": "十月革命",
+   "stype": 8,
+   "next": {
+    "id": 513,
+    "name": "甘古特два",
+    "stype": 8,
+    "level": 75,
+    "ammo": 1600,
+    "steel": 4200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "514": {
+   "code": "314",
+   "name": "谢菲尔德",
+   "stype": 3,
+   "next": {
+    "id": 705,
+    "name": "谢菲尔德改",
+    "stype": 3,
+    "level": 55,
+    "ammo": 460,
+    "steel": 460,
+    "forward": true,
+    "items": []
+   }
+  },
+  "515": {
+   "code": "315",
+   "name": "皇家方舟",
+   "stype": 11,
+   "next": {
+    "id": 393,
+    "name": "皇家方舟改",
+    "stype": 11,
+    "level": 45,
+    "ammo": 1300,
+    "steel": 1800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "516": {
+   "code": "313",
+   "name": "塔什干",
+   "stype": 2,
+   "next": {
+    "id": 395,
+    "name": "塔什干改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 400,
+    "steel": 360,
+    "forward": true,
+    "items": []
+   }
+  },
+  "517": {
+   "code": "317",
+   "name": "占守",
+   "stype": 1,
+   "next": {
+    "id": 376,
+    "name": "占守改",
+    "stype": 1,
+    "level": 40,
+    "ammo": 90,
+    "steel": 60,
+    "forward": true,
+    "items": []
+   }
+  },
+  "518": {
+   "code": "318",
+   "name": "国后",
+   "stype": 1,
+   "next": {
+    "id": 377,
+    "name": "国后改",
+    "stype": 1,
+    "level": 40,
+    "ammo": 90,
+    "steel": 60,
+    "forward": true,
+    "items": []
+   }
+  },
+  "519": {
+   "code": "319",
+   "name": "杰维斯",
+   "stype": 2,
+   "next": {
+    "id": 394,
+    "name": "杰维斯改",
+    "stype": 2,
+    "level": 45,
+    "ammo": 170,
+    "steel": 150,
+    "forward": true,
+    "items": []
+   }
+  },
+  "520": {
+   "code": "320",
+   "name": "雅努斯",
+   "stype": 2,
+   "next": {
+    "id": 893,
+    "name": "雅努斯改",
+    "stype": 2,
+    "level": 55,
+    "ammo": 170,
+    "steel": 370,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 90
+     }
+    ]
+   }
+  },
+  "521": {
+   "code": "321",
+   "name": "春日丸",
+   "stype": 7,
+   "next": {
+    "id": 526,
+    "name": "大鹰",
+    "stype": 7,
+    "level": 30,
+    "ammo": 190,
+    "steel": 350,
+    "forward": true,
+    "items": []
+   }
+  },
+  "522": {
+   "code": "322",
+   "name": "八幡丸",
+   "stype": 7,
+   "next": {
+    "id": 884,
+    "name": "云鹰",
+    "stype": 7,
+    "level": 33,
+    "ammo": 200,
+    "steel": 350,
+    "forward": true,
+    "items": []
+   }
+  },
+  "524": {
+   "code": "334",
+   "name": "择捉",
+   "stype": 1,
+   "next": {
+    "id": 383,
+    "name": "择捉改",
+    "stype": 1,
+    "level": 37,
+    "ammo": 95,
+    "steel": 55,
+    "forward": true,
+    "items": []
+   }
+  },
+  "525": {
+   "code": "335",
+   "name": "松轮",
+   "stype": 1,
+   "next": {
+    "id": 384,
+    "name": "松轮改",
+    "stype": 1,
+    "level": 37,
+    "ammo": 95,
+    "steel": 55,
+    "forward": true,
+    "items": []
+   }
+  },
+  "526": {
+   "code": "326",
+   "name": "大鹰",
+   "stype": 7,
+   "next": {
+    "id": 380,
+    "name": "大鹰改",
+    "stype": 7,
+    "level": 60,
+    "ammo": 230,
+    "steel": 390,
+    "forward": true,
+    "items": []
+   }
+  },
+  "527": {
+   "code": "327",
+   "name": "岸波",
+   "stype": 2,
+   "next": {
+    "id": 686,
+    "name": "岸波改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 180,
+    "steel": 120,
+    "forward": true,
+    "items": []
+   }
+  },
+  "528": {
+   "code": "328",
+   "name": "早波",
+   "stype": 2,
+   "next": {
+    "id": 688,
+    "name": "早波改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 240,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "531": {
+   "code": "339",
+   "name": "佐渡",
+   "stype": 1,
+   "next": {
+    "id": 385,
+    "name": "佐渡改",
+    "stype": 1,
+    "level": 37,
+    "ammo": 95,
+    "steel": 55,
+    "forward": true,
+    "items": []
+   }
+  },
+  "532": {
+   "code": "332",
+   "name": "凉月",
+   "stype": 2,
+   "next": {
+    "id": 537,
+    "name": "凉月改",
+    "stype": 2,
+    "level": 55,
+    "ammo": 430,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "533": {
+   "code": "333",
+   "name": "冬月",
+   "stype": 2,
+   "next": {
+    "id": 538,
+    "name": "冬月改",
+    "stype": 2,
+    "level": 55,
+    "ammo": 430,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "534": {
+   "code": "324",
+   "name": "神鹰",
+   "stype": 7,
+   "next": {
+    "id": 381,
+    "name": "神鹰改",
+    "stype": 7,
+    "level": 60,
+    "ammo": 280,
+    "steel": 420,
+    "forward": true,
+    "items": []
+   }
+  },
+  "535": {
+   "code": "325",
+   "name": "路易吉·托雷利",
+   "stype": 13,
+   "next": {
+    "id": 605,
+    "name": "路易吉·托雷利改",
+    "stype": 13,
+    "level": 30,
+    "ammo": 60,
+    "steel": 190,
+    "forward": true,
+    "items": []
+   }
+  },
+  "539": {
+   "code": "329",
+   "name": "UIT-25",
+   "stype": 13,
+   "next": {
+    "id": 530,
+    "name": "伊504",
+    "stype": 13,
+    "level": 55,
+    "ammo": 320,
+    "steel": 180,
+    "forward": true,
+    "items": []
+   }
+  },
+  "540": {
+   "code": "340",
+   "name": "对马",
+   "stype": 1,
+   "next": {
+    "id": 386,
+    "name": "对马改",
+    "stype": 1,
+    "level": 47,
+    "ammo": 105,
+    "steel": 75,
+    "forward": true,
+    "items": []
+   }
+  },
+  "543": {
+   "code": "343",
+   "name": "长波改二",
+   "stype": 2,
+   "next": {
+    "id": 743,
+    "name": "长波改二补",
+    "stype": 2,
+    "level": 92,
+    "ammo": 790,
+    "steel": 760,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 60
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 48
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 3
+     }
+    ]
+   }
+  },
+  "544": {
+   "code": "344",
+   "name": "甘比尔湾",
+   "stype": 7,
+   "next": {
+    "id": 396,
+    "name": "甘比尔湾改",
+    "stype": 7,
+    "level": 45,
+    "ammo": 900,
+    "steel": 300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "545": {
+   "code": "345",
+   "name": "萨拉托加Mk.II",
+   "stype": 11,
+   "next": {
+    "id": 550,
+    "name": "萨拉托加Mk.II Mod.2",
+    "stype": 18,
+    "level": 85,
+    "ammo": 2500,
+    "steel": 5500,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "549": {
+   "code": "349",
+   "name": "无畏",
+   "stype": 11,
+   "next": {
+    "id": 397,
+    "name": "无畏改",
+    "stype": 11,
+    "level": 50,
+    "ammo": 3200,
+    "steel": 4000,
+    "forward": true,
+    "items": []
+   }
+  },
+  "550": {
+   "code": "350",
+   "name": "萨拉托加Mk.II Mod.2",
+   "stype": 18,
+   "next": {
+    "id": 545,
+    "name": "萨拉托加Mk.II",
+    "stype": 11,
+    "level": 90,
+    "ammo": 2500,
+    "steel": 5500,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "551": {
+   "code": "351",
+   "name": "日振",
+   "stype": 1,
+   "next": {
+    "id": 678,
+    "name": "日振改",
+    "stype": 1,
+    "level": 37,
+    "ammo": 95,
+    "steel": 45,
+    "forward": true,
+    "items": []
+   }
+  },
+  "552": {
+   "code": "352",
+   "name": "大东",
+   "stype": 1,
+   "next": {
+    "id": 679,
+    "name": "大东改",
+    "stype": 1,
+    "level": 37,
+    "ammo": 95,
+    "steel": 45,
+    "forward": true,
+    "items": []
+   }
+  },
+  "555": {
+   "code": "355",
+   "name": "瑞凤改二",
+   "stype": 7,
+   "next": {
+    "id": 560,
+    "name": "瑞凤改二乙",
+    "stype": 7,
+    "level": 80,
+    "ammo": 180,
+    "steel": 80,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 5
+     }
+    ]
+   }
+  },
+  "560": {
+   "code": "360",
+   "name": "瑞凤改二乙",
+   "stype": 7,
+   "next": {
+    "id": 555,
+    "name": "瑞凤改二",
+    "stype": 7,
+    "level": 80,
+    "ammo": 180,
+    "steel": 80,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 5
+     }
+    ]
+   }
+  },
+  "561": {
+   "code": "361",
+   "name": "塞缪尔·B·罗伯茨",
+   "stype": 2,
+   "next": {
+    "id": 681,
+    "name": "塞缪尔·B·罗伯茨改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 160,
+    "steel": 130,
+    "forward": true,
+    "items": []
+   }
+  },
+  "562": {
+   "code": "362",
+   "name": "约翰斯顿",
+   "stype": 2,
+   "next": {
+    "id": 689,
+    "name": "约翰斯顿改",
+    "stype": 2,
+    "level": 55,
+    "ammo": 270,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 80
+     }
+    ]
+   }
+  },
+  "565": {
+   "code": "365",
+   "name": "福江",
+   "stype": 1,
+   "next": {
+    "id": 685,
+    "name": "福江改",
+    "stype": 1,
+    "level": 48,
+    "ammo": 105,
+    "steel": 75,
+    "forward": true,
+    "items": []
+   }
+  },
+  "570": {
+   "code": "370",
+   "name": "平户",
+   "stype": 1,
+   "next": {
+    "id": 684,
+    "name": "平户改",
+    "stype": 1,
+    "level": 48,
+    "ammo": 105,
+    "steel": 75,
+    "forward": true,
+    "items": []
+   }
+  },
+  "571": {
+   "code": "371",
+   "name": "纳尔逊",
+   "stype": 9,
+   "next": {
+    "id": 576,
+    "name": "纳尔逊改",
+    "stype": 9,
+    "level": 50,
+    "ammo": 1700,
+    "steel": 2800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "572": {
+   "code": "372",
+   "name": "罗德尼",
+   "stype": 9,
+   "next": {
+    "id": 577,
+    "name": "罗德尼改",
+    "stype": 9,
+    "level": 50,
+    "ammo": 1700,
+    "steel": 2800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "574": {
+   "code": "374",
+   "name": "哥特兰",
+   "stype": 3,
+   "next": {
+    "id": 579,
+    "name": "哥特兰改",
+    "stype": 3,
+    "level": 55,
+    "ammo": 450,
+    "steel": 550,
+    "forward": true,
+    "items": []
+   }
+  },
+  "575": {
+   "code": "375",
+   "name": "西北风",
+   "stype": 2,
+   "next": {
+    "id": 580,
+    "name": "西北风改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 190,
+    "steel": 130,
+    "forward": true,
+    "items": []
+   }
+  },
+  "578": {
+   "code": "378",
+   "name": "朝霜改二",
+   "stype": 2,
+   "next": {
+    "id": 744,
+    "name": "朝霜改二补",
+    "stype": 2,
+    "level": 92,
+    "ammo": 790,
+    "steel": 760,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 48
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 36
+     }
+    ]
+   }
+  },
+  "579": {
+   "code": "379",
+   "name": "哥特兰改",
+   "stype": 3,
+   "next": {
+    "id": 630,
+    "name": "哥特兰andra",
+    "stype": 3,
+    "level": 85,
+    "ammo": 1200,
+    "steel": 3900,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 35
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 55
+     },
+     {
+      "kind": "material",
+      "key": "catapult",
+      "name": "试制甲板用弹射器",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "581": {
+   "code": "381",
+   "name": "日进",
+   "stype": 16,
+   "next": {
+    "id": 690,
+    "name": "日进改",
+    "stype": 16,
+    "level": 40,
+    "ammo": 320,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "582": {
+   "code": "382",
+   "name": "夏云",
+   "stype": 2,
+   "next": {
+    "id": 721,
+    "name": "夏云改",
+    "stype": 2,
+    "level": 38,
+    "ammo": 180,
+    "steel": 130,
+    "forward": true,
+    "items": []
+   }
+  },
+  "583": {
+   "code": "383",
+   "name": "峰云",
+   "stype": 2,
+   "next": {
+    "id": 687,
+    "name": "峰云改",
+    "stype": 2,
+    "level": 38,
+    "ammo": 180,
+    "steel": 130,
+    "forward": true,
+    "items": []
+   }
+  },
+  "584": {
+   "code": "384",
+   "name": "八丈",
+   "stype": 1,
+   "next": {
+    "id": 378,
+    "name": "八丈改",
+    "stype": 1,
+    "level": 40,
+    "ammo": 90,
+    "steel": 60,
+    "forward": true,
+    "items": []
+   }
+  },
+  "585": {
+   "code": "385",
+   "name": "石垣",
+   "stype": 1,
+   "next": {
+    "id": 379,
+    "name": "石垣改",
+    "stype": 1,
+    "level": 40,
+    "ammo": 90,
+    "steel": 60,
+    "forward": true,
+    "items": []
+   }
+  },
+  "588": {
+   "code": "388",
+   "name": "山风改二",
+   "stype": 2,
+   "next": {
+    "id": 667,
+    "name": "山风改二丁",
+    "stype": 2,
+    "level": 91,
+    "ammo": 170,
+    "steel": 300,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "589": {
+   "code": "389",
+   "name": "阿布鲁奇公爵",
+   "stype": 3,
+   "next": {
+    "id": 693,
+    "name": "阿布鲁奇公爵改",
+    "stype": 3,
+    "level": 45,
+    "ammo": 320,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "590": {
+   "code": "390",
+   "name": "G·加里波第",
+   "stype": 3,
+   "next": {
+    "id": 691,
+    "name": "G·加里波第改",
+    "stype": 3,
+    "level": 45,
+    "ammo": 320,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "593": {
+   "code": "393",
+   "name": "榛名改二乙",
+   "stype": 8,
+   "next": {
+    "id": 954,
+    "name": "榛名改二丙",
+    "stype": 8,
+    "level": 90,
+    "ammo": 1300,
+    "steel": 1700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 35
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 55
+     }
+    ]
+   }
+  },
+  "594": {
+   "code": "404",
+   "name": "赤城改二",
+   "stype": 11,
+   "next": {
+    "id": 599,
+    "name": "赤城改二戊",
+    "stype": 11,
+    "level": 92,
+    "ammo": 2000,
+    "steel": 2800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 80
+     }
+    ]
+   }
+  },
+  "595": {
+   "code": "395",
+   "name": "休斯顿",
+   "stype": 5,
+   "next": {
+    "id": 600,
+    "name": "休斯顿改",
+    "stype": 5,
+    "level": 50,
+    "ammo": 440,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "596": {
+   "code": "396",
+   "name": "弗莱彻",
+   "stype": 2,
+   "next": {
+    "id": 692,
+    "name": "弗莱彻改",
+    "stype": 2,
+    "level": 55,
+    "ammo": 270,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 80
+     }
+    ]
+   }
+  },
+  "597": {
+   "code": "397",
+   "name": "亚特兰大",
+   "stype": 3,
+   "next": {
+    "id": 696,
+    "name": "亚特兰大改",
+    "stype": 3,
+    "level": 50,
+    "ammo": 420,
+    "steel": 360,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 100
+     }
+    ]
+   }
+  },
+  "598": {
+   "code": "398",
+   "name": "火奴鲁鲁",
+   "stype": 3,
+   "next": {
+    "id": 711,
+    "name": "火奴鲁鲁改",
+    "stype": 3,
+    "level": 45,
+    "ammo": 400,
+    "steel": 480,
+    "forward": true,
+    "items": []
+   }
+  },
+  "599": {
+   "code": "409",
+   "name": "赤城改二戊",
+   "stype": 11,
+   "next": {
+    "id": 594,
+    "name": "赤城改二",
+    "stype": 11,
+    "level": 92,
+    "ammo": 2000,
+    "steel": 2800,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 80
+     }
+    ]
+   }
+  },
+  "601": {
+   "code": "401",
+   "name": "科罗拉多",
+   "stype": 9,
+   "next": {
+    "id": 1496,
+    "name": "科罗拉多改",
+    "stype": 9,
+    "level": 45,
+    "ammo": 1600,
+    "steel": 2600,
+    "forward": true,
+    "items": []
+   }
+  },
+  "602": {
+   "code": "402",
+   "name": "南达科他",
+   "stype": 8,
+   "next": {
+    "id": 697,
+    "name": "南达科他改",
+    "stype": 8,
+    "level": 48,
+    "ammo": 2400,
+    "steel": 2700,
+    "forward": true,
+    "items": []
+   }
+  },
+  "603": {
+   "code": "403",
+   "name": "大黄蜂",
+   "stype": 11,
+   "next": {
+    "id": 704,
+    "name": "大黄蜂改",
+    "stype": 11,
+    "level": 40,
+    "ammo": 2000,
+    "steel": 2800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "604": {
+   "code": "399",
+   "name": "德·鲁伊特",
+   "stype": 3,
+   "next": {
+    "id": 609,
+    "name": "德·鲁伊特改",
+    "stype": 3,
+    "level": 50,
+    "ammo": 400,
+    "steel": 360,
+    "forward": true,
+    "items": []
+   }
+  },
+  "605": {
+   "code": "325a",
+   "name": "路易吉·托雷利改",
+   "stype": 13,
+   "next": {
+    "id": 539,
+    "name": "UIT-25",
+    "stype": 13,
+    "level": 40,
+    "ammo": 300,
+    "steel": 160,
+    "forward": true,
+    "items": []
+   }
+  },
+  "610": {
+   "code": "410",
+   "name": "加贺改二戊",
+   "stype": 11,
+   "next": {
+    "id": 646,
+    "name": "加贺改二护",
+    "stype": 11,
+    "level": 84,
+    "ammo": 1840,
+    "steel": 5700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 84
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 84
+     }
+    ]
+   }
+  },
+  "611": {
+   "code": "411",
+   "name": "御藏",
+   "stype": 1,
+   "next": {
+    "id": 616,
+    "name": "御藏改",
+    "stype": 1,
+    "level": 45,
+    "ammo": 175,
+    "steel": 90,
+    "forward": true,
+    "items": []
+   }
+  },
+  "612": {
+   "code": "412",
+   "name": "屋代",
+   "stype": 1,
+   "next": {
+    "id": 617,
+    "name": "屋代改",
+    "stype": 1,
+    "level": 45,
+    "ammo": 105,
+    "steel": 90,
+    "forward": true,
+    "items": []
+   }
+  },
+  "613": {
+   "code": "413",
+   "name": "珀斯",
+   "stype": 3,
+   "next": {
+    "id": 618,
+    "name": "珀斯改",
+    "stype": 3,
+    "level": 45,
+    "ammo": 380,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "614": {
+   "code": "414",
+   "name": "东北风",
+   "stype": 2,
+   "next": {
+    "id": 619,
+    "name": "东北风改",
+    "stype": 2,
+    "level": 35,
+    "ammo": 290,
+    "steel": 180,
+    "forward": true,
+    "items": []
+   }
+  },
+  "615": {
+   "code": "415",
+   "name": "海伦娜",
+   "stype": 3,
+   "next": {
+    "id": 620,
+    "name": "海伦娜改",
+    "stype": 3,
+    "level": 45,
+    "ammo": 400,
+    "steel": 480,
+    "forward": true,
+    "items": []
+   }
+  },
+  "621": {
+   "code": "421",
+   "name": "神州丸",
+   "stype": 17,
+   "next": {
+    "id": 626,
+    "name": "神州丸改",
+    "stype": 17,
+    "level": 48,
+    "ammo": 120,
+    "steel": 600,
+    "forward": true,
+    "items": []
+   }
+  },
+  "622": {
+   "code": "422",
+   "name": "夕张改二",
+   "stype": 3,
+   "next": {
+    "id": 623,
+    "name": "夕张改二特",
+    "stype": 3,
+    "level": 86,
+    "ammo": 180,
+    "steel": 630,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     }
+    ]
+   }
+  },
+  "623": {
+   "code": "423",
+   "name": "夕张改二特",
+   "stype": 3,
+   "next": {
+    "id": 624,
+    "name": "夕张改二丁",
+    "stype": 3,
+    "level": 88,
+    "ammo": 480,
+    "steel": 330,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     }
+    ]
+   }
+  },
+  "624": {
+   "code": "424",
+   "name": "夕张改二丁",
+   "stype": 3,
+   "next": {
+    "id": 622,
+    "name": "夕张改二",
+    "stype": 3,
+    "level": 88,
+    "ammo": 390,
+    "steel": 420,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     }
+    ]
+   }
+  },
+  "625": {
+   "code": "425",
+   "name": "秋霜",
+   "stype": 2,
+   "next": {
+    "id": 695,
+    "name": "秋霜改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 140,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "628": {
+   "code": "428",
+   "name": "弗莱彻改 Mod.2",
+   "stype": 2,
+   "next": {
+    "id": 629,
+    "name": "弗莱彻Mk.II",
+    "stype": 2,
+    "level": 90,
+    "ammo": 445,
+    "steel": 445,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 180
+     }
+    ]
+   }
+  },
+  "629": {
+   "code": "429",
+   "name": "弗莱彻Mk.II",
+   "stype": 2,
+   "next": {
+    "id": 628,
+    "name": "弗莱彻改 Mod.2",
+    "stype": 2,
+    "level": 90,
+    "ammo": 445,
+    "steel": 445,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "631": {
+   "code": "431",
+   "name": "薄云",
+   "stype": 2,
+   "next": {
+    "id": 700,
+    "name": "薄云改",
+    "stype": 2,
+    "level": 40,
+    "ammo": 190,
+    "steel": 130,
+    "forward": true,
+    "items": []
+   }
+  },
+  "632": {
+   "code": "432",
+   "name": "有明",
+   "stype": 2,
+   "next": {
+    "id": 703,
+    "name": "有明改",
+    "stype": 2,
+    "level": 48,
+    "ammo": 100,
+    "steel": 290,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "633": {
+   "code": "433",
+   "name": "夕暮",
+   "stype": 2,
+   "next": {
+    "id": 725,
+    "name": "夕暮改",
+    "stype": 2,
+    "level": 49,
+    "ammo": 120,
+    "steel": 290,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "634": {
+   "code": "434",
+   "name": "迅鲸",
+   "stype": 20,
+   "next": {
+    "id": 639,
+    "name": "迅鲸改",
+    "stype": 20,
+    "level": 45,
+    "ammo": 480,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "635": {
+   "code": "435",
+   "name": "长鲸",
+   "stype": 20,
+   "next": {
+    "id": 640,
+    "name": "长鲸改",
+    "stype": 20,
+    "level": 47,
+    "ammo": 480,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "636": {
+   "code": "436",
+   "name": "伊47",
+   "stype": 13,
+   "next": {
+    "id": 607,
+    "name": "伊47改",
+    "stype": 13,
+    "level": 50,
+    "ammo": 290,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "637": {
+   "code": "437",
+   "name": "第四号海防舰",
+   "stype": 1,
+   "next": {
+    "id": 701,
+    "name": "第四号海防舰改",
+    "stype": 1,
+    "level": 35,
+    "ammo": 70,
+    "steel": 50,
+    "forward": true,
+    "items": []
+   }
+  },
+  "638": {
+   "code": "438",
+   "name": "第三〇号海防舰",
+   "stype": 1,
+   "next": {
+    "id": 712,
+    "name": "第三〇号海防舰改",
+    "stype": 1,
+    "level": 35,
+    "ammo": 70,
+    "steel": 50,
+    "forward": true,
+    "items": []
+   }
+  },
+  "641": {
+   "code": "441",
+   "name": "松",
+   "stype": 2,
+   "next": {
+    "id": 702,
+    "name": "松改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 180,
+    "steel": 120,
+    "forward": true,
+    "items": []
+   }
+  },
+  "642": {
+   "code": "442",
+   "name": "竹",
+   "stype": 2,
+   "next": {
+    "id": 706,
+    "name": "竹改",
+    "stype": 2,
+    "level": 51,
+    "ammo": 190,
+    "steel": 120,
+    "forward": true,
+    "items": []
+   }
+  },
+  "643": {
+   "code": "443",
+   "name": "梅",
+   "stype": 2,
+   "next": {
+    "id": 716,
+    "name": "梅改",
+    "stype": 2,
+    "level": 52,
+    "ammo": 170,
+    "steel": 190,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "644": {
+   "code": "444",
+   "name": "桃",
+   "stype": 2,
+   "next": {
+    "id": 708,
+    "name": "桃改",
+    "stype": 2,
+    "level": 48,
+    "ammo": 180,
+    "steel": 120,
+    "forward": true,
+    "items": []
+   }
+  },
+  "645": {
+   "code": "445",
+   "name": "宗谷灯塔补给",
+   "stype": 22,
+   "next": {
+    "id": 650,
+    "name": "宗谷南极观测",
+    "stype": 22,
+    "level": 60,
+    "ammo": 0,
+    "steel": 700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "646": {
+   "code": "446",
+   "name": "加贺改二护",
+   "stype": 11,
+   "next": {
+    "id": 698,
+    "name": "加贺改二",
+    "stype": 11,
+    "level": 84,
+    "ammo": 2000,
+    "steel": 2900,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 60
+     }
+    ]
+   }
+  },
+  "649": {
+   "code": "449",
+   "name": "高波改二",
+   "stype": 2,
+   "next": {
+    "id": 752,
+    "name": "高波改二侦",
+    "stype": 2,
+    "level": 90,
+    "ammo": 440,
+    "steel": 480,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 18
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 36
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 2
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:129:10",
+      "name": "熟练见张员(★MAX)",
+      "equipId": 129,
+      "starMin": 10,
+      "count": 1
+     },
+     {
+      "kind": "equipment",
+      "key": "equip:28:4",
+      "name": "22号对水上电探(★+4以上)",
+      "equipId": 28,
+      "starMin": 4,
+      "count": 1
+     }
+    ]
+   }
+  },
+  "650": {
+   "code": "450",
+   "name": "宗谷南极观测",
+   "stype": 22,
+   "next": {
+    "id": 699,
+    "name": "宗谷特务舰",
+    "stype": 22,
+    "level": 60,
+    "ammo": 130,
+    "steel": 280,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 5
+     }
+    ]
+   }
+  },
+  "651": {
+   "code": "451",
+   "name": "丹阳",
+   "stype": 2,
+   "next": {
+    "id": 656,
+    "name": "雪风改二",
+    "stype": 2,
+    "level": 88,
+    "ammo": 880,
+    "steel": 780,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 60
+     },
+     {
+      "kind": "material",
+      "key": "report",
+      "name": "战斗详报",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "652": {
+   "code": "452",
+   "name": "球磨改二",
+   "stype": 3,
+   "next": {
+    "id": 657,
+    "name": "球磨改二丁",
+    "stype": 3,
+    "level": 88,
+    "ammo": 240,
+    "steel": 360,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 15
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     }
+    ]
+   }
+  },
+  "653": {
+   "code": "453",
+   "name": "东南风",
+   "stype": 2,
+   "next": {
+    "id": 658,
+    "name": "东南风改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 170,
+    "steel": 100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "654": {
+   "code": "454",
+   "name": "华盛顿",
+   "stype": 8,
+   "next": {
+    "id": 659,
+    "name": "华盛顿改",
+    "stype": 8,
+    "level": 47,
+    "ammo": 2200,
+    "steel": 2800,
+    "forward": true,
+    "items": []
+   }
+  },
+  "655": {
+   "code": "455",
+   "name": "北安普敦",
+   "stype": 5,
+   "next": {
+    "id": 660,
+    "name": "北安普敦改",
+    "stype": 5,
+    "level": 50,
+    "ammo": 440,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "657": {
+   "code": "457",
+   "name": "球磨改二丁",
+   "stype": 3,
+   "next": {
+    "id": 652,
+    "name": "球磨改二",
+    "stype": 3,
+    "level": 88,
+    "ammo": 440,
+    "steel": 160,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 15
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     }
+    ]
+   }
+  },
+  "663": {
+   "code": "463",
+   "name": "矢矧改二",
+   "stype": 3,
+   "next": {
+    "id": 668,
+    "name": "矢矧改二乙",
+    "stype": 3,
+    "level": 90,
+    "ammo": 880,
+    "steel": 480,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 45
+     }
+    ]
+   }
+  },
+  "667": {
+   "code": "467",
+   "name": "山风改二丁",
+   "stype": 2,
+   "next": {
+    "id": 588,
+    "name": "山风改二",
+    "stype": 2,
+    "level": 91,
+    "ammo": 300,
+    "steel": 210,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "668": {
+   "code": "468",
+   "name": "矢矧改二乙",
+   "stype": 3,
+   "next": {
+    "id": 663,
+    "name": "矢矧改二",
+    "stype": 3,
+    "level": 90,
+    "ammo": 880,
+    "steel": 480,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "671": {
+   "code": "471",
+   "name": "卷波",
+   "stype": 2,
+   "next": {
+    "id": 709,
+    "name": "卷波改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 150,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "674": {
+   "code": "474",
+   "name": "玉波",
+   "stype": 2,
+   "next": {
+    "id": 718,
+    "name": "玉波改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 150,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "675": {
+   "code": "475",
+   "name": "凉波",
+   "stype": 2,
+   "next": {
+    "id": 710,
+    "name": "凉波改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 150,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "680": {
+   "code": "284a",
+   "name": "滨波改",
+   "stype": 2,
+   "next": {
+    "id": 983,
+    "name": "滨波改二",
+    "stype": 2,
+    "level": 77,
+    "ammo": 350,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 60
+     }
+    ]
+   }
+  },
+  "681": {
+   "code": "361a",
+   "name": "塞缪尔·B·罗伯茨改",
+   "stype": 2,
+   "next": {
+    "id": 920,
+    "name": "塞缪尔·B·罗伯茨Mk.II",
+    "stype": 2,
+    "level": 78,
+    "ammo": 413,
+    "steel": 413,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 60
+     }
+    ]
+   }
+  },
+  "688": {
+   "code": "328a",
+   "name": "早波改",
+   "stype": 2,
+   "next": {
+    "id": 982,
+    "name": "早波改二",
+    "stype": 2,
+    "level": 79,
+    "ammo": 370,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 78
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "690": {
+   "code": "381a",
+   "name": "日进改",
+   "stype": 16,
+   "next": {
+    "id": 586,
+    "name": "日进甲",
+    "stype": 16,
+    "level": 60,
+    "ammo": 800,
+    "steel": 400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "692": {
+   "code": "396a",
+   "name": "弗莱彻改",
+   "stype": 2,
+   "next": {
+    "id": 628,
+    "name": "弗莱彻改 Mod.2",
+    "stype": 2,
+    "level": 88,
+    "ammo": 890,
+    "steel": 445,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 120
+     }
+    ]
+   }
+  },
+  "698": {
+   "code": "405",
+   "name": "加贺改二",
+   "stype": 11,
+   "next": {
+    "id": 610,
+    "name": "加贺改二戊",
+    "stype": 11,
+    "level": 82,
+    "ammo": 1900,
+    "steel": 2900,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 88
+     }
+    ]
+   }
+  },
+  "699": {
+   "code": "408",
+   "name": "宗谷特务舰",
+   "stype": 22,
+   "next": {
+    "id": 645,
+    "name": "宗谷灯塔补给",
+    "stype": 22,
+    "level": 60,
+    "ammo": 0,
+    "steel": 380,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 5
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 5
+     }
+    ]
+   }
+  },
+  "710": {
+   "code": "475a",
+   "name": "凉波改",
+   "stype": 2,
+   "next": {
+    "id": 1034,
+    "name": "凉波改二",
+    "stype": 2,
+    "level": 82,
+    "ammo": 490,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 82
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "718": {
+   "code": "474a",
+   "name": "玉波改",
+   "stype": 2,
+   "next": {
+    "id": 1033,
+    "name": "玉波改二",
+    "stype": 2,
+    "level": 81,
+    "ammo": 490,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 81
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "720": {
+   "code": "486a",
+   "name": "早潮改",
+   "stype": 2,
+   "next": {
+    "id": 915,
+    "name": "早潮改二",
+    "stype": 2,
+    "level": 75,
+    "ammo": 460,
+    "steel": 380,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "730": {
+   "code": "522a",
+   "name": "稻木改",
+   "stype": 1,
+   "next": {
+    "id": 979,
+    "name": "稻木改二",
+    "stype": 1,
+    "level": 73,
+    "ammo": 370,
+    "steel": 220,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 13
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "731": {
+   "code": "534a",
+   "name": "C·卡佩里尼改",
+   "stype": 13,
+   "next": {
+    "id": 939,
+    "name": "UIT-24",
+    "stype": 13,
+    "level": 40,
+    "ammo": 300,
+    "steel": 160,
+    "forward": true,
+    "items": []
+   }
+  },
+  "734": {
+   "code": "552a",
+   "name": "凤凰城改",
+   "stype": 3,
+   "next": {
+    "id": 957,
+    "name": "贝尔格拉诺将军",
+    "stype": 3,
+    "level": 75,
+    "ammo": 680,
+    "steel": 780,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     },
+     {
+      "kind": "material",
+      "key": "armsMat",
+      "name": "新型兵装资材",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "740": {
+   "code": "612b",
+   "name": "光荣改",
+   "stype": 8,
+   "next": {
+    "id": 741,
+    "name": "光荣改",
+    "stype": 11,
+    "level": 65,
+    "ammo": 650,
+    "steel": 650,
+    "forward": false,
+    "items": []
+   }
+  },
+  "741": {
+   "code": "617b",
+   "name": "光荣改",
+   "stype": 11,
+   "next": {
+    "id": 740,
+    "name": "光荣改",
+    "stype": 8,
+    "level": 65,
+    "ammo": 650,
+    "steel": 650,
+    "forward": true,
+    "items": []
+   }
+  },
+  "877": {
+   "code": "477",
+   "name": "加富尔伯爵",
+   "stype": 9,
+   "next": {
+    "id": 878,
+    "name": "加富尔伯爵改",
+    "stype": 8,
+    "level": 48,
+    "ammo": 2900,
+    "steel": 1700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 30
+     }
+    ]
+   }
+  },
+  "878": {
+   "code": "478",
+   "name": "加富尔伯爵改",
+   "stype": 8,
+   "next": {
+    "id": 879,
+    "name": "加富尔伯爵nuovo",
+    "stype": 8,
+    "level": 74,
+    "ammo": 3700,
+    "steel": 5000,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 50
+     }
+    ]
+   }
+  },
+  "881": {
+   "code": "481",
+   "name": "伊201",
+   "stype": 13,
+   "next": {
+    "id": 719,
+    "name": "伊201改",
+    "stype": 13,
+    "level": 55,
+    "ammo": 250,
+    "steel": 150,
+    "forward": true,
+    "items": []
+   }
+  },
+  "882": {
+   "code": "482",
+   "name": "伊203",
+   "stype": 13,
+   "next": {
+    "id": 887,
+    "name": "伊203改",
+    "stype": 13,
+    "level": 55,
+    "ammo": 250,
+    "steel": 150,
+    "forward": true,
+    "items": []
+   }
+  },
+  "883": {
+   "code": "483",
+   "name": "龙凤改二戊",
+   "stype": 7,
+   "next": {
+    "id": 888,
+    "name": "龙凤改二",
+    "stype": 7,
+    "level": 88,
+    "ammo": 980,
+    "steel": 700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "884": {
+   "code": "484",
+   "name": "云鹰",
+   "stype": 7,
+   "next": {
+    "id": 382,
+    "name": "云鹰改",
+    "stype": 7,
+    "level": 62,
+    "ammo": 260,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 32
+     }
+    ]
+   }
+  },
+  "885": {
+   "code": "485",
+   "name": "胜利",
+   "stype": 18,
+   "next": {
+    "id": 713,
+    "name": "胜利改",
+    "stype": 18,
+    "level": 45,
+    "ammo": 1800,
+    "steel": 4700,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "886": {
+   "code": "486",
+   "name": "早潮",
+   "stype": 2,
+   "next": {
+    "id": 720,
+    "name": "早潮改",
+    "stype": 2,
+    "level": 37,
+    "ammo": 190,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "888": {
+   "code": "488",
+   "name": "龙凤改二",
+   "stype": 7,
+   "next": {
+    "id": 883,
+    "name": "龙凤改二戊",
+    "stype": 7,
+    "level": 88,
+    "ammo": 500,
+    "steel": 770,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "891": {
+   "code": "491",
+   "name": "鲑鱼",
+   "stype": 13,
+   "next": {
+    "id": 897,
+    "name": "鲑鱼改",
+    "stype": 13,
+    "level": 45,
+    "ammo": 170,
+    "steel": 130,
+    "forward": true,
+    "items": []
+   }
+  },
+  "892": {
+   "code": "492",
+   "name": "鼓鱼",
+   "stype": 13,
+   "next": {
+    "id": 732,
+    "name": "鼓鱼改",
+    "stype": 13,
+    "level": 50,
+    "ammo": 200,
+    "steel": 140,
+    "forward": true,
+    "items": []
+   }
+  },
+  "894": {
+   "code": "494",
+   "name": "凤翔改二",
+   "stype": 7,
+   "next": {
+    "id": 899,
+    "name": "凤翔改二战",
+    "stype": 7,
+    "level": 92,
+    "ammo": 170,
+    "steel": 800,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "895": {
+   "code": "495",
+   "name": "昭南",
+   "stype": 1,
+   "next": {
+    "id": 714,
+    "name": "昭南改",
+    "stype": 1,
+    "level": 37,
+    "ammo": 95,
+    "steel": 45,
+    "forward": true,
+    "items": []
+   }
+  },
+  "896": {
+   "code": "497",
+   "name": "布鲁克林",
+   "stype": 3,
+   "next": {
+    "id": 722,
+    "name": "布鲁克林改",
+    "stype": 3,
+    "level": 45,
+    "ammo": 400,
+    "steel": 480,
+    "forward": true,
+    "items": []
+   }
+  },
+  "898": {
+   "code": "498",
+   "name": "第二十二号海防舰",
+   "stype": 1,
+   "next": {
+    "id": 728,
+    "name": "第二十二号海防舰改",
+    "stype": 1,
+    "level": 35,
+    "ammo": 110,
+    "steel": 60,
+    "forward": true,
+    "items": []
+   }
+  },
+  "899": {
+   "code": "499",
+   "name": "凤翔改二战",
+   "stype": 7,
+   "next": {
+    "id": 894,
+    "name": "凤翔改二",
+    "stype": 7,
+    "level": 92,
+    "ammo": 230,
+    "steel": 300,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "900": {
+   "code": "500",
+   "name": "山汐丸",
+   "stype": 22,
+   "next": {
+    "id": 717,
+    "name": "山汐丸改",
+    "stype": 22,
+    "level": 48,
+    "ammo": 70,
+    "steel": 280,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 15
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "901": {
+   "code": "501",
+   "name": "标枪",
+   "stype": 2,
+   "next": {
+    "id": 906,
+    "name": "标枪改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 330,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 95
+     }
+    ]
+   }
+  },
+  "903": {
+   "code": "503",
+   "name": "天雾改二",
+   "stype": 2,
+   "next": {
+    "id": 908,
+    "name": "天雾改二丁",
+    "stype": 2,
+    "level": 89,
+    "ammo": 330,
+    "steel": 570,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "904": {
+   "code": "504",
+   "name": "能美",
+   "stype": 1,
+   "next": {
+    "id": 909,
+    "name": "能美改",
+    "stype": 1,
+    "level": 45,
+    "ammo": 125,
+    "steel": 90,
+    "forward": true,
+    "items": []
+   }
+  },
+  "905": {
+   "code": "505",
+   "name": "仓桥",
+   "stype": 1,
+   "next": {
+    "id": 910,
+    "name": "仓桥改",
+    "stype": 1,
+    "level": 45,
+    "ammo": 175,
+    "steel": 90,
+    "forward": true,
+    "items": []
+   }
+  },
+  "908": {
+   "code": "508",
+   "name": "天雾改二丁",
+   "stype": 2,
+   "next": {
+    "id": 903,
+    "name": "天雾改二",
+    "stype": 2,
+    "level": 89,
+    "ammo": 480,
+    "steel": 330,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 5
+     }
+    ]
+   }
+  },
+  "911": {
+   "code": "511",
+   "name": "大和改二",
+   "stype": 8,
+   "next": {
+    "id": 916,
+    "name": "大和改二重",
+    "stype": 10,
+    "level": 93,
+    "ammo": 3600,
+    "steel": 3300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "913": {
+   "code": "513",
+   "name": "马里兰",
+   "stype": 9,
+   "next": {
+    "id": 918,
+    "name": "马里兰改",
+    "stype": 9,
+    "level": 45,
+    "ammo": 1600,
+    "steel": 2600,
+    "forward": true,
+    "items": []
+   }
+  },
+  "916": {
+   "code": "516",
+   "name": "大和改二重",
+   "stype": 10,
+   "next": {
+    "id": 911,
+    "name": "大和改二",
+    "stype": 8,
+    "level": 93,
+    "ammo": 3300,
+    "steel": 3600,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 50
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 50
+     }
+    ]
+   }
+  },
+  "921": {
+   "code": "521",
+   "name": "鹈来",
+   "stype": 1,
+   "next": {
+    "id": 926,
+    "name": "鹈来改",
+    "stype": 1,
+    "level": 43,
+    "ammo": 110,
+    "steel": 40,
+    "forward": true,
+    "items": []
+   }
+  },
+  "922": {
+   "code": "522",
+   "name": "稻木",
+   "stype": 1,
+   "next": {
+    "id": 730,
+    "name": "稻木改",
+    "stype": 1,
+    "level": 45,
+    "ammo": 130,
+    "steel": 50,
+    "forward": true,
+    "items": []
+   }
+  },
+  "923": {
+   "code": "523",
+   "name": "塔斯卡卢萨",
+   "stype": 5,
+   "next": {
+    "id": 928,
+    "name": "塔斯卡卢萨改",
+    "stype": 5,
+    "level": 50,
+    "ammo": 460,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "924": {
+   "code": "524",
+   "name": "内华达",
+   "stype": 9,
+   "next": {
+    "id": 929,
+    "name": "内华达改",
+    "stype": 9,
+    "level": 40,
+    "ammo": 1500,
+    "steel": 2300,
+    "forward": true,
+    "items": []
+   }
+  },
+  "925": {
+   "code": "525",
+   "name": "兰利",
+   "stype": 7,
+   "next": {
+    "id": 930,
+    "name": "兰利改",
+    "stype": 7,
+    "level": 50,
+    "ammo": 1080,
+    "steel": 480,
+    "forward": true,
+    "items": []
+   }
+  },
+  "927": {
+   "code": "527",
+   "name": "英勇",
+   "stype": 9,
+   "next": {
+    "id": 733,
+    "name": "英勇改",
+    "stype": 9,
+    "level": 73,
+    "ammo": 1100,
+    "steel": 1200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "929": {
+   "code": "529",
+   "name": "内华达改",
+   "stype": 9,
+   "next": {
+    "id": 936,
+    "name": "内华达改 Mod.2",
+    "stype": 9,
+    "level": 60,
+    "ammo": 1700,
+    "steel": 2500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "931": {
+   "code": "531",
+   "name": "突击者",
+   "stype": 11,
+   "next": {
+    "id": 723,
+    "name": "突击者改",
+    "stype": 11,
+    "level": 55,
+    "ammo": 480,
+    "steel": 1000,
+    "forward": true,
+    "items": []
+   }
+  },
+  "932": {
+   "code": "532",
+   "name": "印第安纳",
+   "stype": 8,
+   "next": {
+    "id": 937,
+    "name": "印第安纳改",
+    "stype": 8,
+    "level": 48,
+    "ammo": 2400,
+    "steel": 2700,
+    "forward": true,
+    "items": []
+   }
+  },
+  "933": {
+   "code": "533",
+   "name": "马萨诸塞",
+   "stype": 8,
+   "next": {
+    "id": 938,
+    "name": "马萨诸塞改",
+    "stype": 8,
+    "level": 48,
+    "ammo": 2400,
+    "steel": 2700,
+    "forward": true,
+    "items": []
+   }
+  },
+  "934": {
+   "code": "534",
+   "name": "C·卡佩里尼",
+   "stype": 13,
+   "next": {
+    "id": 731,
+    "name": "C·卡佩里尼改",
+    "stype": 13,
+    "level": 30,
+    "ammo": 50,
+    "steel": 190,
+    "forward": true,
+    "items": []
+   }
+  },
+  "935": {
+   "code": "535",
+   "name": "让·巴尔",
+   "stype": 8,
+   "next": {
+    "id": 724,
+    "name": "让·巴尔改",
+    "stype": 8,
+    "level": 45,
+    "ammo": 1760,
+    "steel": 2400,
+    "forward": true,
+    "items": []
+   }
+  },
+  "939": {
+   "code": "539",
+   "name": "UIT-24",
+   "stype": 13,
+   "next": {
+    "id": 940,
+    "name": "伊503",
+    "stype": 13,
+    "level": 55,
+    "ammo": 360,
+    "steel": 180,
+    "forward": true,
+    "items": []
+   }
+  },
+  "941": {
+   "code": "541",
+   "name": "海伍德·L·E",
+   "stype": 2,
+   "next": {
+    "id": 726,
+    "name": "海伍德·L·E改",
+    "stype": 2,
+    "level": 55,
+    "ammo": 270,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 80
+     }
+    ]
+   }
+  },
+  "942": {
+   "code": "542",
+   "name": "理查德·P·利里",
+   "stype": 2,
+   "next": {
+    "id": 737,
+    "name": "理查德·P·利里改",
+    "stype": 2,
+    "level": 55,
+    "ammo": 270,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 80
+     }
+    ]
+   }
+  },
+  "943": {
+   "code": "543",
+   "name": "熊野丸",
+   "stype": 17,
+   "next": {
+    "id": 948,
+    "name": "熊野丸改",
+    "stype": 17,
+    "level": 50,
+    "ammo": 370,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 18
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 22
+     }
+    ]
+   }
+  },
+  "944": {
+   "code": "544",
+   "name": "平安丸",
+   "stype": 20,
+   "next": {
+    "id": 949,
+    "name": "平安丸改",
+    "stype": 20,
+    "level": 25,
+    "ammo": 480,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "945": {
+   "code": "545",
+   "name": "第百一号输送舰",
+   "stype": 17,
+   "next": {
+    "id": 727,
+    "name": "第百一号输送舰改",
+    "stype": 17,
+    "level": 50,
+    "ammo": 60,
+    "steel": 170,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 11
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 9
+     }
+    ]
+   }
+  },
+  "952": {
+   "code": "552",
+   "name": "凤凰城",
+   "stype": 3,
+   "next": {
+    "id": 734,
+    "name": "凤凰城改",
+    "stype": 3,
+    "level": 45,
+    "ammo": 400,
+    "steel": 480,
+    "forward": true,
+    "items": []
+   }
+  },
+  "953": {
+   "code": "553",
+   "name": "朝日",
+   "stype": 21,
+   "next": {
+    "id": 958,
+    "name": "朝日改",
+    "stype": 19,
+    "level": 30,
+    "ammo": 100,
+    "steel": 1900,
+    "forward": true,
+    "items": []
+   }
+  },
+  "954": {
+   "code": "554",
+   "name": "榛名改二丙",
+   "stype": 8,
+   "next": {
+    "id": 593,
+    "name": "榛名改二乙",
+    "stype": 8,
+    "level": 90,
+    "ammo": 1300,
+    "steel": 1700,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 35
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 15
+     }
+    ]
+   }
+  },
+  "955": {
+   "code": "555",
+   "name": "清霜改二",
+   "stype": 2,
+   "next": {
+    "id": 960,
+    "name": "清霜改二丁",
+    "stype": 2,
+    "level": 86,
+    "ammo": 170,
+    "steel": 330,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "960": {
+   "code": "560",
+   "name": "清霜改二丁",
+   "stype": 2,
+   "next": {
+    "id": 955,
+    "name": "清霜改二",
+    "stype": 2,
+    "level": 86,
+    "ammo": 330,
+    "steel": 170,
+    "forward": false,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "962": {
+   "code": "562",
+   "name": "莫加多尔",
+   "stype": 2,
+   "next": {
+    "id": 967,
+    "name": "莫加多尔改",
+    "stype": 2,
+    "level": 42,
+    "ammo": 480,
+    "steel": 350,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 10
+     }
+    ]
+   }
+  },
+  "964": {
+   "code": "564",
+   "name": "白云",
+   "stype": 2,
+   "next": {
+    "id": 729,
+    "name": "白云改",
+    "stype": 2,
+    "level": 40,
+    "ammo": 190,
+    "steel": 160,
+    "forward": true,
+    "items": []
+   }
+  },
+  "965": {
+   "code": "565",
+   "name": "光荣",
+   "stype": 3,
+   "next": {
+    "id": 970,
+    "name": "光荣改",
+    "stype": 3,
+    "level": 52,
+    "ammo": 380,
+    "steel": 520,
+    "forward": true,
+    "items": []
+   }
+  },
+  "966": {
+   "code": "566",
+   "name": "列克星敦",
+   "stype": 11,
+   "next": {
+    "id": 735,
+    "name": "列克星敦改",
+    "stype": 11,
+    "level": 40,
+    "ammo": 800,
+    "steel": 1100,
+    "forward": true,
+    "items": []
+   }
+  },
+  "971": {
+   "code": "571",
+   "name": "伊36",
+   "stype": 14,
+   "next": {
+    "id": 976,
+    "name": "伊36改",
+    "stype": 14,
+    "level": 50,
+    "ammo": 290,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "972": {
+   "code": "572",
+   "name": "伊41",
+   "stype": 14,
+   "next": {
+    "id": 977,
+    "name": "伊41改",
+    "stype": 14,
+    "level": 50,
+    "ammo": 290,
+    "steel": 170,
+    "forward": true,
+    "items": []
+   }
+  },
+  "973": {
+   "code": "573",
+   "name": "吞武里",
+   "stype": 1,
+   "next": {
+    "id": 978,
+    "name": "吞武里改",
+    "stype": 1,
+    "level": 40,
+    "ammo": 300,
+    "steel": 160,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 10
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 20
+     }
+    ]
+   }
+  },
+  "984": {
+   "code": "584",
+   "name": "刺鲅",
+   "stype": 13,
+   "next": {
+    "id": 989,
+    "name": "刺鲅改",
+    "stype": 13,
+    "level": 50,
+    "ammo": 200,
+    "steel": 140,
+    "forward": true,
+    "items": []
+   }
+  },
+  "985": {
+   "code": "585",
+   "name": "鲦鱼",
+   "stype": 13,
+   "next": {
+    "id": 990,
+    "name": "鲦鱼改",
+    "stype": 13,
+    "level": 50,
+    "ammo": 200,
+    "steel": 140,
+    "forward": true,
+    "items": []
+   }
+  },
+  "988": {
+   "code": "588",
+   "name": "南海",
+   "stype": 22,
+   "next": {
+    "id": 996,
+    "name": "野埼",
+    "stype": 22,
+    "level": 16,
+    "ammo": 10,
+    "steel": 60,
+    "forward": true,
+    "items": []
+   }
+  },
+  "990": {
+   "code": "590",
+   "name": "鲦鱼改",
+   "stype": 13,
+   "next": {
+    "id": 1007,
+    "name": "列奥纳多·达·芬奇",
+    "stype": 13,
+    "level": 82,
+    "ammo": 510,
+    "steel": 390,
+    "forward": true,
+    "items": []
+   }
+  },
+  "991": {
+   "code": "591",
+   "name": "里诺",
+   "stype": 3,
+   "next": {
+    "id": 747,
+    "name": "里诺改",
+    "stype": 3,
+    "level": 50,
+    "ammo": 420,
+    "steel": 360,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 20
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 100
+     }
+    ]
+   }
+  },
+  "992": {
+   "code": "592",
+   "name": "杉",
+   "stype": 2,
+   "next": {
+    "id": 997,
+    "name": "杉改",
+    "stype": 2,
+    "level": 46,
+    "ammo": 190,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 17
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 22
+     }
+    ]
+   }
+  },
+  "993": {
+   "code": "593",
+   "name": "㭴",
+   "stype": 2,
+   "next": {
+    "id": 742,
+    "name": "㭴改",
+    "stype": 2,
+    "level": 46,
+    "ammo": 190,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 17
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 22
+     }
+    ]
+   }
+  },
+  "994": {
+   "code": "594",
+   "name": "榧",
+   "stype": 2,
+   "next": {
+    "id": 736,
+    "name": "榧改",
+    "stype": 2,
+    "level": 46,
+    "ammo": 190,
+    "steel": 180,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 17
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 22
+     }
+    ]
+   }
+  },
+  "995": {
+   "code": "595",
+   "name": "大泊",
+   "stype": 22,
+   "next": {
+    "id": 1000,
+    "name": "大泊改",
+    "stype": 22,
+    "level": 55,
+    "ammo": 130,
+    "steel": 330,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 8
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 12
+     }
+    ]
+   }
+  },
+  "996": {
+   "code": "596",
+   "name": "野埼",
+   "stype": 22,
+   "next": {
+    "id": 1002,
+    "name": "野埼改",
+    "stype": 22,
+    "level": 60,
+    "ammo": 10,
+    "steel": 60,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 7
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 9
+     }
+    ]
+   }
+  },
+  "998": {
+   "code": "598",
+   "name": "挪威",
+   "stype": 1,
+   "next": {
+    "id": 738,
+    "name": "挪威改",
+    "stype": 1,
+    "level": 43,
+    "ammo": 200,
+    "steel": 180,
+    "forward": true,
+    "items": []
+   }
+  },
+  "999": {
+   "code": "599",
+   "name": "埃兹沃尔",
+   "stype": 1,
+   "next": {
+    "id": 739,
+    "name": "埃兹沃尔改",
+    "stype": 1,
+    "level": 43,
+    "ammo": 200,
+    "steel": 180,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1001": {
+   "code": "601",
+   "name": "基洛夫",
+   "stype": 3,
+   "next": {
+    "id": 1006,
+    "name": "基洛夫改",
+    "stype": 3,
+    "level": 55,
+    "ammo": 480,
+    "steel": 390,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 18
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 26
+     },
+     {
+      "kind": "material",
+      "key": "tech",
+      "name": "海外舰最新技术",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "1003": {
+   "code": "603",
+   "name": "岛根丸",
+   "stype": 22,
+   "next": {
+    "id": 1008,
+    "name": "岛根丸改",
+    "stype": 22,
+    "level": 60,
+    "ammo": 70,
+    "steel": 280,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 22
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 18
+     }
+    ]
+   }
+  },
+  "1005": {
+   "code": "605",
+   "name": "明尼阿波利斯",
+   "stype": 5,
+   "next": {
+    "id": 1010,
+    "name": "明尼阿波利斯改",
+    "stype": 5,
+    "level": 50,
+    "ammo": 460,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1022": {
+   "code": "612",
+   "name": "光荣",
+   "stype": 8,
+   "next": {
+    "id": 1027,
+    "name": "光荣",
+    "stype": 11,
+    "level": 10,
+    "ammo": 650,
+    "steel": 650,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1023": {
+   "code": "613",
+   "name": "独立",
+   "stype": 7,
+   "next": {
+    "id": 1028,
+    "name": "独立改",
+    "stype": 7,
+    "level": 50,
+    "ammo": 1080,
+    "steel": 480,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1025": {
+   "code": "615",
+   "name": "胡蜂",
+   "stype": 11,
+   "next": {
+    "id": 1030,
+    "name": "胡蜂改",
+    "stype": 11,
+    "level": 50,
+    "ammo": 3200,
+    "steel": 4000,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1027": {
+   "code": "617",
+   "name": "光荣",
+   "stype": 11,
+   "next": {
+    "id": 741,
+    "name": "光荣改",
+    "stype": 11,
+    "level": 50,
+    "ammo": 650,
+    "steel": 650,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1028": {
+   "code": "618",
+   "name": "独立改",
+   "stype": 7,
+   "next": {
+    "id": 1036,
+    "name": "独立 Flight II",
+    "stype": 7,
+    "level": 85,
+    "ammo": 1280,
+    "steel": 680,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 50
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 85
+     },
+     {
+      "kind": "material",
+      "key": "tech",
+      "name": "海外舰最新技术",
+      "count": 2
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "1034": {
+   "code": "624",
+   "name": "凉波改二",
+   "stype": 2,
+   "next": {
+    "id": 745,
+    "name": "凉波改二补",
+    "stype": 2,
+    "level": 92,
+    "ammo": 790,
+    "steel": 760,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 48
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 36
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 2
+     }
+    ]
+   }
+  },
+  "1035": {
+   "code": "625",
+   "name": "吹雪改三",
+   "stype": 2,
+   "next": {
+    "id": 1040,
+    "name": "吹雪改三护(六式)",
+    "stype": 2,
+    "level": 95,
+    "ammo": 1680,
+    "steel": 780,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "tech",
+      "name": "海外舰最新技术",
+      "count": 5
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 5
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 1946
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 320
+     }
+    ]
+   }
+  },
+  "1041": {
+   "code": "631",
+   "name": "花月",
+   "stype": 2,
+   "next": {
+    "id": 1046,
+    "name": "花月改",
+    "stype": 2,
+    "level": 55,
+    "ammo": 430,
+    "steel": 270,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1044": {
+   "code": "634",
+   "name": "桐",
+   "stype": 2,
+   "next": {
+    "id": 746,
+    "name": "桐改",
+    "stype": 2,
+    "level": 53,
+    "ammo": 190,
+    "steel": 180,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1051": {
+   "code": "641",
+   "name": "阿尔及利亚",
+   "stype": 5,
+   "next": {
+    "id": 1056,
+    "name": "阿尔及利亚改",
+    "stype": 5,
+    "level": 50,
+    "ammo": 420,
+    "steel": 280,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1053": {
+   "code": "643",
+   "name": "秃鹫",
+   "stype": 2,
+   "next": {
+    "id": 1058,
+    "name": "秃鹫改",
+    "stype": 2,
+    "level": 30,
+    "ammo": 130,
+    "steel": 110,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1055": {
+   "code": "645",
+   "name": "贝阿恩",
+   "stype": 11,
+   "next": {
+    "id": 1060,
+    "name": "贝阿恩改",
+    "stype": 11,
+    "level": 40,
+    "ammo": 560,
+    "steel": 1200,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1060": {
+   "code": "650",
+   "name": "贝阿恩改",
+   "stype": 11,
+   "next": {
+    "id": 1061,
+    "name": "贝阿恩 amélioration",
+    "stype": 11,
+    "level": 75,
+    "ammo": 1080,
+    "steel": 1600,
+    "forward": true,
+    "items": [
+     {
+      "kind": "material",
+      "key": "blueprint",
+      "name": "改装设计图",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "instantBuild",
+      "name": "高速建造材",
+      "count": 40
+     },
+     {
+      "kind": "material",
+      "key": "devMat",
+      "name": "开发资材",
+      "count": 60
+     },
+     {
+      "kind": "material",
+      "key": "tech",
+      "name": "海外舰最新技术",
+      "count": 1
+     },
+     {
+      "kind": "material",
+      "key": "arsenal",
+      "name": "工厂资源",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "1062": {
+   "code": "652",
+   "name": "维斯比",
+   "stype": 2,
+   "next": {
+    "id": 1067,
+    "name": "维斯比改",
+    "stype": 2,
+    "level": 50,
+    "ammo": 120,
+    "steel": 70,
+    "forward": true,
+    "items": []
+   }
+  },
+  "1065": {
+   "code": "655",
+   "name": "日枝丸",
+   "stype": 20,
+   "next": {
+    "id": 1070,
+    "name": "日枝丸改",
+    "stype": 20,
+    "level": 55,
+    "ammo": 480,
+    "steel": 500,
+    "forward": true,
+    "items": []
+   }
+  }
+ },
+ "revision": "205303|205275"
+}

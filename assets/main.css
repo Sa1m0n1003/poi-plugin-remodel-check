@@ -1,0 +1,591 @@
+/*
+  改造材料检查 样式
+  表格布局仿照「资源小偷 Pro」：flex 行 + 固定列宽 + 横向滚动，材料按列带图标。
+  所有选择器都挂在 #rmc-main-wrapper 下，避免污染 poi 其它界面。
+*/
+
+#rmc-main-wrapper {
+  height: 100%;
+  overflow: auto;
+  padding-bottom: 20px;
+  font-size: 13px;
+}
+
+#rmc-main-wrapper.rmc-dark {
+  color-scheme: dark;
+}
+#rmc-main-wrapper.rmc-light {
+  color-scheme: light;
+}
+
+/* 滚动条跟主题走 */
+#rmc-main-wrapper::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+#rmc-main-wrapper.rmc-dark::-webkit-scrollbar-thumb {
+  background: #565656;
+  border-radius: 5px;
+}
+#rmc-main-wrapper.rmc-dark::-webkit-scrollbar-track {
+  background: #2b2b2b;
+}
+#rmc-main-wrapper.rmc-light::-webkit-scrollbar-thumb {
+  background: #b5b5b5;
+  border-radius: 5px;
+}
+#rmc-main-wrapper.rmc-light::-webkit-scrollbar-track {
+  background: #ededed;
+}
+
+/* ---------- 顶部 ---------- */
+
+#rmc-main-wrapper .rmc-header {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px 4px;
+}
+
+#rmc-main-wrapper .rmc-title {
+  font-size: 16px;
+  font-weight: 600;
+  flex: none;
+  white-space: nowrap;
+}
+
+#rmc-main-wrapper .rmc-stats {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 12px;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 12px;
+  color: #999;
+}
+#rmc-main-wrapper .rmc-stat {
+  flex: none;
+  white-space: nowrap;
+}
+
+#rmc-main-wrapper .rmc-stat b {
+  font-weight: 600;
+}
+#rmc-main-wrapper .rmc-stat-ok {
+  color: #2caa68;
+}
+#rmc-main-wrapper .rmc-stat-short {
+  color: #dd5a5a;
+}
+
+#rmc-main-wrapper .rmc-refresh {
+  flex: none;
+}
+#rmc-main-wrapper .rmc-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+#rmc-main-wrapper .rmc-header-actions .btn {
+  flex: none;
+  white-space: nowrap;
+}
+#rmc-main-wrapper .rmc-wiki-status {
+  flex: none;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  color: #999;
+}
+#rmc-main-wrapper .rmc-wiki-status-latest,
+#rmc-main-wrapper .rmc-wiki-status-updated {
+  color: #2caa68;
+}
+#rmc-main-wrapper .rmc-wiki-status-error {
+  color: #dd5a5a;
+}
+
+#rmc-main-wrapper .rmc-options {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 14px;
+  padding: 2px 16px 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  font-size: 12px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+#rmc-main-wrapper .rmc-options::-webkit-scrollbar,
+#rmc-main-wrapper .rmc-toolbar::-webkit-scrollbar {
+  display: none;
+}
+#rmc-main-wrapper .rmc-options > * {
+  flex: none;
+  white-space: nowrap;
+}
+
+#rmc-main-wrapper .rmc-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  font-weight: normal;
+  cursor: pointer;
+}
+#rmc-main-wrapper .rmc-checkbox input {
+  margin: 0;
+}
+
+#rmc-main-wrapper .rmc-muted {
+  color: #999;
+}
+#rmc-main-wrapper .rmc-red {
+  color: #dd5a5a;
+}
+#rmc-main-wrapper .rmc-green {
+  color: #2caa68;
+}
+
+#rmc-main-wrapper .rmc-warnings {
+  margin: 0 16px 8px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #d49a32;
+  background: rgba(212, 154, 50, 0.12);
+}
+
+/* ---------- 标签页与工具栏 ---------- */
+
+#rmc-main-wrapper .nav-tabs {
+  margin: 0 16px;
+}
+
+#rmc-main-wrapper .rmc-tab {
+  padding: 10px 16px 0;
+}
+
+#rmc-main-wrapper .rmc-toolbar {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+#rmc-main-wrapper .rmc-search {
+  flex: 0 1 220px;
+  min-width: 120px;
+  max-width: 280px;
+}
+
+#rmc-main-wrapper .rmc-toolbar-hint {
+  font-size: 12px;
+}
+
+#rmc-main-wrapper .rmc-toolbar .btn,
+#rmc-main-wrapper .rmc-column-toggle {
+  flex: none;
+  white-space: nowrap;
+}
+
+/* 列设置面板 */
+#rmc-main-wrapper .rmc-column-panel {
+  margin-bottom: 8px;
+  padding: 6px 8px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background: rgba(127, 127, 127, 0.08);
+  font-size: 12px;
+}
+#rmc-main-wrapper .rmc-column-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+  color: #999;
+}
+#rmc-main-wrapper .rmc-column-panel-head .rmc-link:disabled {
+  color: #777;
+  cursor: default;
+  text-decoration: none;
+}
+#rmc-main-wrapper .rmc-column-panel-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+#rmc-main-wrapper .rmc-column-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  font-weight: normal;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#rmc-main-wrapper .rmc-column-option input {
+  margin: 0;
+}
+
+/* ---------- 表格 ---------- */
+
+#rmc-main-wrapper .rmc-table {
+  width: 100%;
+  border: 1px solid #555;
+  margin-bottom: 12px;
+}
+
+/* 舰娘表：列宽固定，表格外框宽度始终等于列宽总和（窗口变窄时由页面横向滚动，右边框不会跟着窗口移动） */
+#rmc-main-wrapper .rmc-table-ships {
+  width: max-content;
+  max-width: none;
+}
+/* 汇总表：宽度固定为各列之和，不随窗口拉宽 */
+#rmc-main-wrapper .rmc-table-summary {
+  width: max-content;
+  max-width: none;
+}
+
+#rmc-main-wrapper .rmc-table-inner {
+  width: 100%;
+}
+
+/* 行用 grid 布局：表头与数据行共用行内 grid-template-columns，列线严格对齐 */
+#rmc-main-wrapper .rmc-row {
+  display: grid;
+  width: 100%;
+}
+
+#rmc-main-wrapper .rmc-row:not(:last-child) {
+  border-bottom: 1px solid #555;
+}
+
+/* 表头吸顶：滚动时固定在窗口顶部（滚动容器为 #rmc-main-wrapper） */
+#rmc-main-wrapper .rmc-row-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  font-weight: 600;
+  background: #3a3a3a;
+}
+#rmc-main-wrapper.rmc-light .rmc-row-header {
+  background: #e9e9e9;
+}
+
+/* 材料分组表头：资源 / 道具 / 装备 */
+#rmc-main-wrapper .rmc-group-head {
+  justify-content: center;
+  padding: 3px 4px;
+  background: rgba(127, 127, 127, 0.16);
+  border-bottom: 1px solid #555;
+}
+#rmc-main-wrapper .rmc-group-head .rmc-cat-tag {
+  padding: 1px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+#rmc-main-wrapper.rmc-light .rmc-group-head {
+  background: rgba(127, 127, 127, 0.16);
+}
+
+#rmc-main-wrapper .rmc-row-data:hover {
+  background: rgba(127, 127, 127, 0.14);
+}
+
+#rmc-main-wrapper .rmc-row-excluded {
+  opacity: 0.5;
+}
+
+#rmc-main-wrapper .rmc-row-short {
+  color: #dd5a5a;
+}
+
+#rmc-main-wrapper .rmc-cell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  gap: 2px 5px;
+  padding: 4px 6px;
+  overflow: hidden;
+  box-sizing: border-box;
+  font-size: 12px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+/* 舰娘与目标形态两列：只有表头居中，数据保持左对齐 */
+#rmc-main-wrapper .rmc-row-data .rmc-col-ship,
+#rmc-main-wrapper .rmc-row-data .rmc-col-target {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+#rmc-main-wrapper .rmc-row .rmc-cell:not(:last-child) {
+  border-right: 1px solid #555;
+}
+
+/* 固定列（列宽由网格模板控制，这里只管单元格内部对齐） */
+#rmc-main-wrapper .rmc-row .rmc-cell {
+  width: auto;
+  min-width: 0;
+}
+#rmc-main-wrapper .rmc-col-action {
+  gap: 2px 4px;
+}
+#rmc-main-wrapper .rmc-col-status {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px 4px;
+  text-align: center;
+}
+
+/* 材料列 */
+#rmc-main-wrapper .rmc-mat-col {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 3px 4px;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+#rmc-main-wrapper .rmc-mat-head {
+  gap: 2px;
+  padding: 4px 2px;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+#rmc-main-wrapper .rmc-col-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+#rmc-main-wrapper .rmc-mat-label {
+  display: block;
+  white-space: nowrap;
+  word-break: normal;
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+#rmc-main-wrapper .rmc-mat-line {
+  display: block;
+  white-space: nowrap;
+}
+
+#rmc-main-wrapper .rmc-mat-have {
+  font-size: 11px;
+}
+
+#rmc-main-wrapper .rmc-mat-zero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(127, 127, 127, 0.45);
+}
+
+#rmc-main-wrapper .rmc-mat-short {
+  background: rgba(221, 90, 90, 0.08);
+}
+
+/* ---------- 控件 ---------- */
+
+#rmc-main-wrapper .rmc-target-select {
+  width: 100%;
+  max-width: 100%;
+  height: 24px;
+  padding: 1px 2px;
+  font-size: 12px;
+  color: inherit;
+  background-color: transparent;
+  border: 1px solid rgba(127, 127, 127, 0.45);
+  border-radius: 3px;
+}
+
+#rmc-main-wrapper .rmc-link {
+  padding: 0;
+  border: none;
+  background: none;
+  color: #4aa3df;
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+#rmc-main-wrapper .rmc-link:hover {
+  text-decoration: underline;
+}
+
+#rmc-main-wrapper .rmc-marked-tag {
+  padding: 0 4px;
+  border: 1px solid rgba(127, 127, 127, 0.45);
+  border-radius: 3px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #999;
+}
+
+/* ---------- 单元格内容 ---------- */
+
+#rmc-main-wrapper .rmc-ship-name {
+  width: 100%;
+  font-weight: 600;
+  white-space: nowrap;
+}
+#rmc-main-wrapper .rmc-stype-tag {
+  padding: 0 4px;
+  border: 1px solid rgba(127, 127, 127, 0.4);
+  border-radius: 3px;
+  font-size: 10px;
+  line-height: 1.45;
+  color: #8fb8d8;
+  white-space: nowrap;
+}
+#rmc-main-wrapper .rmc-ship-id {
+  font-size: 11px;
+  color: #999;
+}
+#rmc-main-wrapper .rmc-req {
+  color: #999;
+}
+
+#rmc-main-wrapper .rmc-badge {
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+#rmc-main-wrapper .rmc-badge-ok {
+  color: #2caa68;
+  background: rgba(44, 170, 104, 0.12);
+  border-color: rgba(44, 170, 104, 0.45);
+}
+#rmc-main-wrapper .rmc-badge-short {
+  color: #dd5a5a;
+  background: rgba(221, 90, 90, 0.12);
+  border-color: rgba(221, 90, 90, 0.45);
+}
+#rmc-main-wrapper .rmc-badge-unknown,
+#rmc-main-wrapper .rmc-badge-waiting {
+  color: #999;
+  background: rgba(127, 127, 127, 0.12);
+  border-color: rgba(127, 127, 127, 0.35);
+}
+#rmc-main-wrapper .rmc-short-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  width: 100%;
+}
+#rmc-main-wrapper .rmc-short-line {
+  font-size: 11px;
+  line-height: 1.35;
+  color: #dd5a5a;
+  word-break: break-all;
+}
+
+/* ---------- 汇总表 ---------- */
+
+#rmc-main-wrapper .rmc-sum-col-cat {
+  justify-content: center;
+}
+#rmc-main-wrapper .rmc-cat-tag {
+  padding: 0 5px;
+  border: 1px solid rgba(127, 127, 127, 0.4);
+  border-radius: 3px;
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+#rmc-main-wrapper .rmc-cat-tag-resource {
+  color: #4aa3df;
+  border-color: rgba(74, 163, 223, 0.5);
+}
+#rmc-main-wrapper .rmc-cat-tag-item {
+  color: #d49a32;
+  border-color: rgba(212, 154, 50, 0.5);
+}
+#rmc-main-wrapper .rmc-cat-tag-equipment {
+  color: #a98bd8;
+  border-color: rgba(169, 139, 216, 0.5);
+}
+#rmc-main-wrapper .rmc-sum-col-name {
+  gap: 6px;
+  justify-content: center;
+  white-space: nowrap;
+}
+#rmc-main-wrapper .rmc-sum-col-name > span {
+  white-space: nowrap;
+}
+#rmc-main-wrapper .rmc-sum-col-name .rmc-col-icon {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  flex: none;
+}
+#rmc-main-wrapper .rmc-sum-col-num {
+  justify-content: center;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---------- 汇总与提示 ---------- */
+
+#rmc-main-wrapper .rmc-summary-note {
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #999;
+}
+
+#rmc-main-wrapper .rmc-summary-foot {
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #999;
+}
+
+#rmc-main-wrapper .rmc-empty {
+  padding: 24px 12px;
+  text-align: center;
+  font-size: 13px;
+  color: #999;
+}
+
+#rmc-main-wrapper .rmc-foot {
+  margin: 14px 16px 0;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(127, 127, 127, 0.3);
+  font-size: 11px;
+  line-height: 1.6;
+  color: #999;
+}

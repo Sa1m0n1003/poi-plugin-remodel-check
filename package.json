@@ -1,0 +1,51 @@
+{
+  "name": "poi-plugin-remodel-check",
+  "version": "1.4.0",
+  "description": "改造材料检查：列出可改造/未达等级舰娘及各目标形态所需材料，按现有库存计算不足并汇总",
+  "main": "index.es",
+  "files": [
+    "index.es",
+    "src",
+    "ui",
+    "assets",
+    "data",
+    "tools",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "poi-plugin",
+    "kancolle",
+    "remodel",
+    "materials"
+  ],
+  "author": {
+    "name": "Sa1m0n1003",
+    "links": "https://github.com/Sa1m0n1003"
+  },
+  "license": "MIT",
+  "poiPlugin": {
+    "id": "remodel-check",
+    "title": "改造材料检查",
+    "description": "列出可改造/未达等级舰娘及各目标形态所需材料，按现有库存计算不足并汇总，支持自动更新舰娘百科改造数据",
+    "icon": "fa/cogs",
+    "priority": 50,
+    "apiVer": {
+      "11.99.99": "1.4.0"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sa1m0n1003/poi-plugin-remodel-check.git"
+  },
+  "homepage": "https://github.com/Sa1m0n1003/poi-plugin-remodel-check",
+  "bugs": {
+    "url": "https://github.com/Sa1m0n1003/poi-plugin-remodel-check/issues"
+  }
+}
