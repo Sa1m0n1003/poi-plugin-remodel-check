@@ -676,15 +676,15 @@ class RemodelCheck extends Component {
       foot = `${unknownRows} 项库存未知`
     }
 
-    const counts = view.summaryCounts || { ready: view.included.length, waiting: 0, markedReady: 0 }
-    const totalIncluded = counts.ready + counts.waiting
-    const excluded = counts.markedReady + counts.markedWaiting
+    const counts = view.summaryCounts || { ready: view.included.length, marked: 0 }
+    const totalIncluded = counts.ready
+    const excluded = counts.marked || 0
     const markedNote = excluded ? `，排除不改造 ${excluded} 艘` : ''
 
     return (
       <div className="rmc-tab">
         <div className="rmc-summary-note">
-          {`计入 ${totalIncluded} 艘（可改造 ${counts.ready}、未达等级 ${counts.waiting}${markedNote}）${
+          {`按可改造 ${totalIncluded} 艘各改造一次计算${markedNote}${
             includeConversions ? '，含互转' : ''
           }`}
         </div>

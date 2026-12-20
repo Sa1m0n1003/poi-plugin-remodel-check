@@ -463,18 +463,12 @@ export const selectView = (report, includeConversions, markedSet, targetChoices)
     markedWaiting,
     markedCount: markedReady.length + markedWaiting.length,
     included: unmarkedReady,
-    // 材料汇总覆盖所有计入的舰娘：可改造 + 未达等级（都按各自选定的目标形态累计），排除标记为不改造的
+    // 材料汇总只统计「可改造」页里计入的舰娘（未达等级不计入），排除标记为不改造的
     summaryCounts: {
       ready: unmarkedReady.length,
-      waiting: unmarkedWaiting.length,
-      markedReady: markedReady.length,
-      markedWaiting: markedWaiting.length,
+      marked: markedReady.length,
     },
-    summary: summarize(
-      [...unmarkedReady, ...unmarkedWaiting],
-      report.inventory,
-      report.equips
-    ),
+    summary: summarize(unmarkedReady, report.inventory, report.equips),
     hiddenConversionCount,
   }
 }
